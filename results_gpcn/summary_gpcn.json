@@ -1,0 +1,30 @@
+{
+  "train_time_sec": 99.9,
+  "final_train_energy": 23.169,
+  "test_acc_iterative_inference": 13.03,
+  "test_acc_prototype_matching": 28.22,
+  "per_class_test_acc": {
+    "airplane": 0.8,
+    "automobile": 3.7,
+    "bird": 0.0,
+    "cat": 13.5,
+    "deer": 13.5,
+    "dog": 1.8,
+    "frog": 77.9,
+    "horse": 6.4,
+    "ship": 0.3,
+    "truck": 12.4
+  },
+  "final_equilibrium_energies_from_noise": {
+    "airplane": 247.045959,
+    "automobile": 236.814468,
+    "bird": 333.832336,
+    "cat": 330.597198,
+    "deer": 303.668335,
+    "dog": 425.048828,
+    "frog": 269.698517,
+    "horse": 352.078949,
+    "ship": 323.867554,
+    "truck": 258.024292
+  }
+}

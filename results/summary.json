@@ -1,0 +1,204 @@
+{
+  "final_test_acc": 81.03,
+  "per_class_test_acc": {
+    "airplane": 85.4,
+    "automobile": 91.0,
+    "bird": 72.1,
+    "cat": 60.0,
+    "deer": 81.5,
+    "dog": 72.4,
+    "frog": 87.5,
+    "horse": 82.9,
+    "ship": 89.6,
+    "truck": 87.9
+  },
+  "train_time_sec": 696.8,
+  "equilibrium_summary": {
+    "Pure PC (Gray Init)": {
+      "airplane": {
+        "final_free_energy": 0.003523,
+        "forward_pred_class": "airplane",
+        "forward_target_logit": 0.911,
+        "forward_target_prob": 0.2145
+      },
+      "automobile": {
+        "final_free_energy": 0.049565,
+        "forward_pred_class": "ship",
+        "forward_target_logit": 0.0496,
+        "forward_target_prob": 0.0944
+      },
+      "bird": {
+        "final_free_energy": 0.013205,
+        "forward_pred_class": "bird",
+        "forward_target_logit": 0.467,
+        "forward_target_prob": 0.1428
+      },
+      "cat": {
+        "final_free_energy": 0.010112,
+        "forward_pred_class": "cat",
+        "forward_target_logit": 0.6043,
+        "forward_target_prob": 0.1626
+      },
+      "deer": {
+        "final_free_energy": 0.021631,
+        "forward_pred_class": "deer",
+        "forward_target_logit": 0.3356,
+        "forward_target_prob": 0.1258
+      },
+      "dog": {
+        "final_free_energy": 0.038081,
+        "forward_pred_class": "cat",
+        "forward_target_logit": 0.1318,
+        "forward_target_prob": 0.1026
+      },
+      "frog": {
+        "final_free_energy": 0.049695,
+        "forward_pred_class": "cat",
+        "forward_target_logit": -0.0021,
+        "forward_target_prob": 0.09
+      },
+      "horse": {
+        "final_free_energy": 0.042124,
+        "forward_pred_class": "cat",
+        "forward_target_logit": 0.0034,
+        "forward_target_prob": 0.0904
+      },
+      "ship": {
+        "final_free_energy": 0.001772,
+        "forward_pred_class": "ship",
+        "forward_target_logit": 0.9499,
+        "forward_target_prob": 0.2217
+      },
+      "truck": {
+        "final_free_energy": 0.047366,
+        "forward_pred_class": "ship",
+        "forward_target_logit": 0.1026,
+        "forward_target_prob": 0.0998
+      }
+    },
+    "Pure PC (Noise Init)": {
+      "airplane": {
+        "final_free_energy": 0.005899,
+        "forward_pred_class": "airplane",
+        "forward_target_logit": 0.7209,
+        "forward_target_prob": 0.1807
+      },
+      "automobile": {
+        "final_free_energy": 0.014484,
+        "forward_pred_class": "automobile",
+        "forward_target_logit": 0.4457,
+        "forward_target_prob": 0.14
+      },
+      "bird": {
+        "final_free_energy": 0.002836,
+        "forward_pred_class": "bird",
+        "forward_target_logit": 0.7647,
+        "forward_target_prob": 0.1882
+      },
+      "cat": {
+        "final_free_energy": 0.015248,
+        "forward_pred_class": "cat",
+        "forward_target_logit": 0.39,
+        "forward_target_prob": 0.1319
+      },
+      "deer": {
+        "final_free_energy": 0.002721,
+        "forward_pred_class": "deer",
+        "forward_target_logit": 0.9573,
+        "forward_target_prob": 0.2223
+      },
+      "dog": {
+        "final_free_energy": 0.022194,
+        "forward_pred_class": "dog",
+        "forward_target_logit": 0.2987,
+        "forward_target_prob": 0.1211
+      },
+      "frog": {
+        "final_free_energy": 0.001584,
+        "forward_pred_class": "frog",
+        "forward_target_logit": 0.9974,
+        "forward_target_prob": 0.2313
+      },
+      "horse": {
+        "final_free_energy": 0.003287,
+        "forward_pred_class": "horse",
+        "forward_target_logit": 0.8764,
+        "forward_target_prob": 0.2071
+      },
+      "ship": {
+        "final_free_energy": 0.002597,
+        "forward_pred_class": "ship",
+        "forward_target_logit": 0.953,
+        "forward_target_prob": 0.2223
+      },
+      "truck": {
+        "final_free_energy": 0.002027,
+        "forward_pred_class": "truck",
+        "forward_target_logit": 0.9042,
+        "forward_target_prob": 0.2131
+      }
+    },
+    "PC + Prior (L2 + TV)": {
+      "airplane": {
+        "final_free_energy": 0.003833,
+        "forward_pred_class": "airplane",
+        "forward_target_logit": 0.9092,
+        "forward_target_prob": 0.2141
+      },
+      "automobile": {
+        "final_free_energy": 0.050615,
+        "forward_pred_class": "ship",
+        "forward_target_logit": 0.0446,
+        "forward_target_prob": 0.0938
+      },
+      "bird": {
+        "final_free_energy": 0.013733,
+        "forward_pred_class": "bird",
+        "forward_target_logit": 0.46,
+        "forward_target_prob": 0.1418
+      },
+      "cat": {
+        "final_free_energy": 0.010261,
+        "forward_pred_class": "cat",
+        "forward_target_logit": 0.6019,
+        "forward_target_prob": 0.1622
+      },
+      "deer": {
+        "final_free_energy": 0.023359,
+        "forward_pred_class": "deer",
+        "forward_target_logit": 0.3143,
+        "forward_target_prob": 0.1232
+      },
+      "dog": {
+        "final_free_energy": 0.038926,
+        "forward_pred_class": "cat",
+        "forward_target_logit": 0.1311,
+        "forward_target_prob": 0.1024
+      },
+      "frog": {
+        "final_free_energy": 0.051304,
+        "forward_pred_class": "cat",
+        "forward_target_logit": -0.0106,
+        "forward_target_prob": 0.0891
+      },
+      "horse": {
+        "final_free_energy": 0.042932,
+        "forward_pred_class": "cat",
+        "forward_target_logit": -0.0035,
+        "forward_target_prob": 0.0898
+      },
+      "ship": {
+        "final_free_energy": 0.001847,
+        "forward_pred_class": "ship",
+        "forward_target_logit": 0.9508,
+        "forward_target_prob": 0.2218
+      },
+      "truck": {
+        "final_free_energy": 0.0482,
+        "forward_pred_class": "ship",
+        "forward_target_logit": 0.0995,
+        "forward_target_prob": 0.0994
+      }
+    }
+  }
+}
