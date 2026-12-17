@@ -1,0 +1,11 @@
+{
+  "seeds": [
+    610,
+    611,
+    612
+  ],
+  "dt": 0.0005,
+  "generated_time_seconds": 15.0,
+  "rule": "mask only a row whose state becomes non-finite",
+  "source": "normalized-step checkpoints; no further learning"
+}

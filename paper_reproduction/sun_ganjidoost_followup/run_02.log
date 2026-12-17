@@ -1,0 +1,6 @@
+sun: 12 rows, 7.54 seconds
+legacy_type_i: 6 rows, 0.03 seconds
+paired_modes: 3 rows, 0.29 seconds
+pchn: 48 rows, 69.17 seconds
+mnist_step: 45 rows, 50.02 seconds
+Total: 127.04 seconds

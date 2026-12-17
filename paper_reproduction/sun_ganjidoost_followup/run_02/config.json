@@ -1,0 +1,93 @@
+{
+  "command": [
+    "paper_reproduction/sun_ganjidoost_followup/diagnostics.py",
+    "--out",
+    "paper_reproduction/sun_ganjidoost_followup/run_02"
+  ],
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.3",
+  "seeds": [
+    2500,
+    2501,
+    2502
+  ],
+  "sun": {
+    "dt": 0.001,
+    "tau": 0.1,
+    "gamma": 0.2,
+    "train_seconds": 60,
+    "infer_seconds": 40,
+    "wd": [
+      0,
+      0.05
+    ],
+    "ad": [
+      0,
+      0.05
+    ],
+    "draws_per_tag": 64,
+    "heldout_per_tag": 200
+  },
+  "legacy": {
+    "datasets": [
+      "single",
+      "multi"
+    ],
+    "ad": 0.05,
+    "training": false
+  },
+  "paired_modes": {
+    "seed": 6901,
+    "sigma": 0.15,
+    "modes_per_tag": [
+      1,
+      2
+    ],
+    "wd": 0.01,
+    "ad": 0.05
+  },
+  "pchn": {
+    "seed_offset": 7300,
+    "dt": 0.001,
+    "tau": 0.1,
+    "gamma_matrix": 0.2,
+    "gamma_bias": 0.1,
+    "wd": 0,
+    "sigma_cue": 0.7071067811865476,
+    "dims": 100,
+    "patterns": 10,
+    "presentations": [
+      1,
+      5
+    ],
+    "draws_per_pattern": 4,
+    "hold_seconds": 10,
+    "inference_seconds": 30,
+    "match_rms": 0.2,
+    "stationary_speed_rms": 0.001,
+    "activation": "ReLU"
+  },
+  "mnist_step": {
+    "seeds": [
+      610,
+      611,
+      612
+    ],
+    "seed_offset": 9800,
+    "targets": [
+      0,
+      3,
+      6,
+      9
+    ],
+    "inference_seconds": 1.5,
+    "dt": [
+      0.005,
+      0.0005,
+      "below sector bound"
+    ],
+    "weights": "old Type I normalized-step checkpoints",
+    "tau": 0.1,
+    "ad": 0.05
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "command": [
+    "paper_reproduction/type3_followup/initialization_checks.py",
+    "--reproduction",
+    "paper_reproduction/type3_followup/reproduction",
+    "--diagnosis",
+    "paper_reproduction/type3_followup/diagnosis",
+    "--out",
+    "paper_reproduction/type3_followup/initialization"
+  ],
+  "seeds": [
+    2500,
+    2501,
+    2502
+  ],
+  "schedules": [
+    "online",
+    "staged"
+  ],
+  "tag": 0,
+  "dt": 0.02,
+  "final_seconds": 60,
+  "baseline_euler_dt": 0.001,
+  "tested_rk4_dt": 0.01,
+  "choices": "same held-out samples and warm states as diagnosis"
+}

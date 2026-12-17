@@ -1,0 +1,12 @@
+{
+  "n": 366,
+  "correct": 41,
+  "outside": 315,
+  "wrong": 10,
+  "nonfinite": 0,
+  "wrong_by_cluster": {
+    "1": 4,
+    "5": 5,
+    "4": 1
+  }
+}

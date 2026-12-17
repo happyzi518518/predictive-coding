@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "E:\NJUHomework\Intro2Neuroscience\TagReverse\paper_reproduction\sun_ganjidoost_followup\author_mnist.py", line 122, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Happyzi\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "E:\NJUHomework\Intro2Neuroscience\TagReverse\paper_reproduction\sun_ganjidoost_followup\author_mnist.py", line 80, in main
+    net.Load(str(WEIGHTS))
+    ~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\NJUHomework\Intro2Neuroscience\TagReverse\paper_reproduction\sources\peBogacz-master\python\NeuralNetwork.py", line 887, in Load
+    L.Load(fp)
+    ~~~~~~^^^^
+  File "E:\NJUHomework\Intro2Neuroscience\TagReverse\paper_reproduction\sources\peBogacz-master\python\Layer.py", line 87, in Load
+    self.variance = np.asscalar( np.load (fp) )
+                    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+ValueError: can only convert an array of size 1 to a Python scalar

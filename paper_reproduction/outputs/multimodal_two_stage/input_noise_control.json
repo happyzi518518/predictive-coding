@@ -1,0 +1,57 @@
+[
+  {
+    "seed": 2500,
+    "raw_random_correct_cluster": 0.0,
+    "generated_correct_cluster": 0.32786885245901637,
+    "valid_modes_per_tag": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  },
+  {
+    "seed": 2501,
+    "raw_random_correct_cluster": 0.0,
+    "generated_correct_cluster": 0.15300546448087432,
+    "valid_modes_per_tag": [
+      [
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4
+      ]
+    ]
+  },
+  {
+    "seed": 2502,
+    "raw_random_correct_cluster": 0.0,
+    "generated_correct_cluster": 0.2677595628415301,
+    "valid_modes_per_tag": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  }
+]

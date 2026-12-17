@@ -1,0 +1,6 @@
+{"seed": 2500, "schedule": "online", "source_hits": [0, 47, 0, 47, 44], "mode_bucket_changes": [0, 0], "euler_legacy_max_abs_delta": 2.55351295663786e-14}
+{"seed": 2501, "schedule": "online", "source_hits": [26, 48, 28, 48, 38], "mode_bucket_changes": [0, 0], "euler_legacy_max_abs_delta": 3.9968028886505635e-15}
+{"seed": 2502, "schedule": "online", "source_hits": [15, 48, 15, 48, 47], "mode_bucket_changes": [0, 0], "euler_legacy_max_abs_delta": 2.3314683517128287e-14}
+{"seed": 2500, "schedule": "staged", "source_hits": [48, 48, 48, 48, 12], "mode_bucket_changes": [0, 0], "euler_legacy_max_abs_delta": 4.107825191113079e-15}
+{"seed": 2501, "schedule": "staged", "source_hits": [46, 48, 46, 48, 9], "mode_bucket_changes": [0, 0], "euler_legacy_max_abs_delta": 3.6193270602780103e-14}
+{"seed": 2502, "schedule": "staged", "source_hits": [34, 48, 34, 48, 9], "mode_bucket_changes": [0, 0], "euler_legacy_max_abs_delta": 1.4432899320127035e-15}

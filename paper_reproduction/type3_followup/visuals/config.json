@@ -1,0 +1,21 @@
+{
+  "command": [
+    "paper_reproduction/type3_followup/figures.py",
+    "--reproduction",
+    "paper_reproduction/type3_followup/reproduction",
+    "--diagnosis",
+    "paper_reproduction/type3_followup/diagnosis",
+    "--out",
+    "paper_reproduction/type3_followup/visuals"
+  ],
+  "plotted_schedules": [
+    "online",
+    "staged"
+  ],
+  "plotted_seed": 2500,
+  "grid_side": 31,
+  "trajectory_budget_seconds": 60,
+  "hidden_warm_up_seconds": 6,
+  "dt": 0.02,
+  "color_rule": "verified root within joint distance .08 and speed < 1e-3"
+}

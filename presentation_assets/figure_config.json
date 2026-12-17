@@ -1,0 +1,13 @@
+{
+  "cifar_seed": 42,
+  "cifar_reference_seed": 1729,
+  "cifar_discriminative_steps": 1000,
+  "cifar_discriminative_lr": 0.05,
+  "cifar_generative_steps": 300,
+  "cifar_generative_lr": 0.08,
+  "cifar_selected_classes": [0, 1, 2, 3, 5, 6, 8, 9],
+  "sun_seed_for_trajectories": 2500,
+  "type3_seed": 2500,
+  "mnist_seed": 610,
+  "figure_dpi": 300
+}

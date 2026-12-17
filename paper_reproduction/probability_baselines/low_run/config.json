@@ -1,0 +1,30 @@
+{
+  "command": [
+    "paper_reproduction/probability_baselines/lowdim.py",
+    "--out",
+    "paper_reproduction/probability_baselines/low_run"
+  ],
+  "seeds": [
+    2500,
+    2501,
+    2502,
+    2503,
+    2504
+  ],
+  "draws_per_tag": 96,
+  "latent_size": 5,
+  "ae_epochs": 24,
+  "pc_epochs": 24,
+  "gmm_k": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "budgets": [
+    12,
+    60
+  ],
+  "noise_sd": 0.3
+}

@@ -1,0 +1,1546 @@
+[
+  {
+    "seed": 610,
+    "model": [
+      {
+        "kind": 1,
+        "val_forward": 0.7437499761581421,
+        "test_forward": 0.7378571629524231
+      },
+      {
+        "kind": 2,
+        "val_forward": 0.6175000071525574,
+        "test_forward": 0.6471428275108337
+      },
+      {
+        "kind": 3,
+        "val_forward": 0.6000000238418579,
+        "test_forward": 0.5914285778999329
+      }
+    ],
+    "generation": {
+      "M1_3": {
+        "n": 90,
+        "finite": 90,
+        "accuracy": 0.14444445073604584,
+        "kid": 7.121377944946289,
+        "nearest_training_feature_median": 5.751194477081299,
+        "distinct_nearest_training": 16,
+        "pixel_duplicates_after_rounding": 0,
+        "outside_pixel_range": 0.6327097415924072,
+        "by_tag": [
+          {
+            "tag": 0,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 22.141528071175298,
+            "feature_pair_distance": 6.988701343536377,
+            "reference_pair_distance": 5.674962997436523,
+            "within_spread": 1.3535633087158203,
+            "train_feature_cluster_hist": [
+              6,
+              3,
+              0
+            ]
+          },
+          {
+            "tag": 1,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 22.8989710853466,
+            "feature_pair_distance": 7.0736083984375,
+            "reference_pair_distance": 4.394192218780518,
+            "within_spread": 1.6780743598937988,
+            "train_feature_cluster_hist": [
+              7,
+              1,
+              1
+            ]
+          },
+          {
+            "tag": 2,
+            "n": 9,
+            "true_classifier_hits": 1,
+            "class_cov_fro": 20.02480138042928,
+            "feature_pair_distance": 7.452146053314209,
+            "reference_pair_distance": 7.841089725494385,
+            "within_spread": 0.9731253385543823,
+            "train_feature_cluster_hist": [
+              5,
+              4,
+              0
+            ]
+          },
+          {
+            "tag": 3,
+            "n": 9,
+            "true_classifier_hits": 5,
+            "class_cov_fro": 20.412527845570715,
+            "feature_pair_distance": 7.278287887573242,
+            "reference_pair_distance": 6.768022537231445,
+            "within_spread": 1.1344847679138184,
+            "train_feature_cluster_hist": [
+              6,
+              3,
+              0
+            ]
+          },
+          {
+            "tag": 4,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 22.73753582103264,
+            "feature_pair_distance": 7.302056312561035,
+            "reference_pair_distance": 5.342159271240234,
+            "within_spread": 1.4467511177062988,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 5,
+            "n": 9,
+            "true_classifier_hits": 4,
+            "class_cov_fro": 15.532771218968431,
+            "feature_pair_distance": 7.3480072021484375,
+            "reference_pair_distance": 7.2498369216918945,
+            "within_spread": 1.0400346517562866,
+            "train_feature_cluster_hist": [
+              2,
+              2,
+              5
+            ]
+          },
+          {
+            "tag": 6,
+            "n": 9,
+            "true_classifier_hits": 1,
+            "class_cov_fro": 22.49733905340304,
+            "feature_pair_distance": 7.60695743560791,
+            "reference_pair_distance": 5.982992649078369,
+            "within_spread": 1.3144967555999756,
+            "train_feature_cluster_hist": [
+              0,
+              2,
+              7
+            ]
+          },
+          {
+            "tag": 7,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 23.107555999440123,
+            "feature_pair_distance": 8.063769340515137,
+            "reference_pair_distance": 6.415470600128174,
+            "within_spread": 1.260450005531311,
+            "train_feature_cluster_hist": [
+              0,
+              7,
+              2
+            ]
+          },
+          {
+            "tag": 8,
+            "n": 9,
+            "true_classifier_hits": 2,
+            "class_cov_fro": 15.352058661269032,
+            "feature_pair_distance": 6.380882740020752,
+            "reference_pair_distance": 6.241177082061768,
+            "within_spread": 1.0937391519546509,
+            "train_feature_cluster_hist": [
+              0,
+              1,
+              8
+            ]
+          },
+          {
+            "tag": 9,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 21.99128875722688,
+            "feature_pair_distance": 7.28078031539917,
+            "reference_pair_distance": 5.6401543617248535,
+            "within_spread": 1.3495231866836548,
+            "train_feature_cluster_hist": [
+              7,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "M1_12": {
+        "n": 90,
+        "finite": 90,
+        "accuracy": 0.1666666716337204,
+        "kid": 7.239781379699707,
+        "nearest_training_feature_median": 5.827000141143799,
+        "distinct_nearest_training": 17,
+        "pixel_duplicates_after_rounding": 0,
+        "outside_pixel_range": 0.6337301731109619,
+        "by_tag": [
+          {
+            "tag": 0,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 17.66018311331614,
+            "feature_pair_distance": 6.641354560852051,
+            "reference_pair_distance": 5.674962997436523,
+            "within_spread": 1.2510381937026978,
+            "train_feature_cluster_hist": [
+              6,
+              3,
+              0
+            ]
+          },
+          {
+            "tag": 1,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 19.54797122628433,
+            "feature_pair_distance": 6.819735527038574,
+            "reference_pair_distance": 4.394192218780518,
+            "within_spread": 1.5840924978256226,
+            "train_feature_cluster_hist": [
+              7,
+              1,
+              1
+            ]
+          },
+          {
+            "tag": 2,
+            "n": 9,
+            "true_classifier_hits": 1,
+            "class_cov_fro": 16.991611566104122,
+            "feature_pair_distance": 7.123555660247803,
+            "reference_pair_distance": 7.841089725494385,
+            "within_spread": 0.9083871245384216,
+            "train_feature_cluster_hist": [
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "tag": 3,
+            "n": 9,
+            "true_classifier_hits": 7,
+            "class_cov_fro": 16.488798279335803,
+            "feature_pair_distance": 6.958536148071289,
+            "reference_pair_distance": 6.768022537231445,
+            "within_spread": 1.0565482378005981,
+            "train_feature_cluster_hist": [
+              6,
+              3,
+              0
+            ]
+          },
+          {
+            "tag": 4,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 18.66071631789699,
+            "feature_pair_distance": 6.890635013580322,
+            "reference_pair_distance": 5.342159271240234,
+            "within_spread": 1.33610999584198,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 5,
+            "n": 9,
+            "true_classifier_hits": 4,
+            "class_cov_fro": 12.493781340189138,
+            "feature_pair_distance": 6.961527347564697,
+            "reference_pair_distance": 7.2498369216918945,
+            "within_spread": 0.9608497619628906,
+            "train_feature_cluster_hist": [
+              2,
+              1,
+              6
+            ]
+          },
+          {
+            "tag": 6,
+            "n": 9,
+            "true_classifier_hits": 1,
+            "class_cov_fro": 18.747785251173948,
+            "feature_pair_distance": 7.151300430297852,
+            "reference_pair_distance": 5.982992649078369,
+            "within_spread": 1.2121236324310303,
+            "train_feature_cluster_hist": [
+              0,
+              2,
+              7
+            ]
+          },
+          {
+            "tag": 7,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 19.87067086704843,
+            "feature_pair_distance": 7.796907901763916,
+            "reference_pair_distance": 6.415470600128174,
+            "within_spread": 1.1983370780944824,
+            "train_feature_cluster_hist": [
+              0,
+              7,
+              2
+            ]
+          },
+          {
+            "tag": 8,
+            "n": 9,
+            "true_classifier_hits": 2,
+            "class_cov_fro": 12.109572057567316,
+            "feature_pair_distance": 5.998438358306885,
+            "reference_pair_distance": 6.241177082061768,
+            "within_spread": 1.0013706684112549,
+            "train_feature_cluster_hist": [
+              0,
+              1,
+              8
+            ]
+          },
+          {
+            "tag": 9,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 17.5712851474372,
+            "feature_pair_distance": 6.918132781982422,
+            "reference_pair_distance": 5.6401543617248535,
+            "within_spread": 1.2457441091537476,
+            "train_feature_cluster_hist": [
+              7,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "M2_3": {
+        "n": 90,
+        "finite": 90,
+        "accuracy": 0.12222222238779068,
+        "kid": 1.3233065605163574,
+        "nearest_training_feature_median": 2.920400619506836,
+        "distinct_nearest_training": 14,
+        "pixel_duplicates_after_rounding": 0,
+        "outside_pixel_range": 0.29589003324508667,
+        "by_tag": [
+          {
+            "tag": 0,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 7.664201284162219,
+            "feature_pair_distance": 2.6383869647979736,
+            "reference_pair_distance": 5.674962997436523,
+            "within_spread": 0.44659844040870667,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 1,
+            "n": 9,
+            "true_classifier_hits": 1,
+            "class_cov_fro": 5.038204868155684,
+            "feature_pair_distance": 2.856881856918335,
+            "reference_pair_distance": 4.394192218780518,
+            "within_spread": 0.6168879270553589,
+            "train_feature_cluster_hist": [
+              0,
+              0,
+              9
+            ]
+          },
+          {
+            "tag": 2,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 13.941265830361596,
+            "feature_pair_distance": 2.769152879714966,
+            "reference_pair_distance": 7.841089725494385,
+            "within_spread": 0.3320992588996887,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 3,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 8.958292979912763,
+            "feature_pair_distance": 2.22857403755188,
+            "reference_pair_distance": 6.768022537231445,
+            "within_spread": 0.32502469420433044,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 4,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 5.6800197252662645,
+            "feature_pair_distance": 2.1239535808563232,
+            "reference_pair_distance": 5.342159271240234,
+            "within_spread": 0.38368454575538635,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 5,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 12.441358701537546,
+            "feature_pair_distance": 3.0329694747924805,
+            "reference_pair_distance": 7.2498369216918945,
+            "within_spread": 0.41782769560813904,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 6,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 8.437501657904685,
+            "feature_pair_distance": 3.150742769241333,
+            "reference_pair_distance": 5.982992649078369,
+            "within_spread": 0.5060398578643799,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 7,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 9.634130303078347,
+            "feature_pair_distance": 2.935917377471924,
+            "reference_pair_distance": 6.415470600128174,
+            "within_spread": 0.44605571031570435,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 8,
+            "n": 9,
+            "true_classifier_hits": 6,
+            "class_cov_fro": 7.957416712059555,
+            "feature_pair_distance": 2.7636303901672363,
+            "reference_pair_distance": 6.241177082061768,
+            "within_spread": 0.4252581298351288,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 9,
+            "n": 9,
+            "true_classifier_hits": 4,
+            "class_cov_fro": 6.826946965268286,
+            "feature_pair_distance": 2.741544485092163,
+            "reference_pair_distance": 5.6401543617248535,
+            "within_spread": 0.46587491035461426,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "M2_12": {
+        "n": 90,
+        "finite": 90,
+        "accuracy": 0.17777778208255768,
+        "kid": 1.093254566192627,
+        "nearest_training_feature_median": 2.9709033966064453,
+        "distinct_nearest_training": 17,
+        "pixel_duplicates_after_rounding": 0,
+        "outside_pixel_range": 0.2634778916835785,
+        "by_tag": [
+          {
+            "tag": 0,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 7.578113594949188,
+            "feature_pair_distance": 2.5313920974731445,
+            "reference_pair_distance": 5.674962997436523,
+            "within_spread": 0.4362346827983856,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 1,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 5.135135010506995,
+            "feature_pair_distance": 2.3812930583953857,
+            "reference_pair_distance": 4.394192218780518,
+            "within_spread": 0.5252430438995361,
+            "train_feature_cluster_hist": [
+              0,
+              0,
+              9
+            ]
+          },
+          {
+            "tag": 2,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 13.693086264564478,
+            "feature_pair_distance": 2.475369453430176,
+            "reference_pair_distance": 7.841089725494385,
+            "within_spread": 0.3020321726799011,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 3,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 9.2112594317655,
+            "feature_pair_distance": 1.7451667785644531,
+            "reference_pair_distance": 6.768022537231445,
+            "within_spread": 0.2615753710269928,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 4,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 5.797203793197237,
+            "feature_pair_distance": 1.9539015293121338,
+            "reference_pair_distance": 5.342159271240234,
+            "within_spread": 0.35577043890953064,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 5,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 12.446160607802646,
+            "feature_pair_distance": 2.614259958267212,
+            "reference_pair_distance": 7.2498369216918945,
+            "within_spread": 0.3565501570701599,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 6,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 8.41986408698745,
+            "feature_pair_distance": 2.980929374694824,
+            "reference_pair_distance": 5.982992649078369,
+            "within_spread": 0.47893911600112915,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 7,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 10.081964616698816,
+            "feature_pair_distance": 2.4050886631011963,
+            "reference_pair_distance": 6.415470600128174,
+            "within_spread": 0.3662927448749542,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 8,
+            "n": 9,
+            "true_classifier_hits": 9,
+            "class_cov_fro": 8.180183022487325,
+            "feature_pair_distance": 2.150329351425171,
+            "reference_pair_distance": 6.241177082061768,
+            "within_spread": 0.33777886629104614,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 9,
+            "n": 9,
+            "true_classifier_hits": 7,
+            "class_cov_fro": 7.183996991954293,
+            "feature_pair_distance": 2.211150884628296,
+            "reference_pair_distance": 5.6401543617248535,
+            "within_spread": 0.37833359837532043,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "M3_3": {
+        "n": 90,
+        "finite": 90,
+        "accuracy": 0.10000000149011612,
+        "kid": 1.313249111175537,
+        "nearest_training_feature_median": 3.039538621902466,
+        "distinct_nearest_training": 20,
+        "pixel_duplicates_after_rounding": 0,
+        "outside_pixel_range": 0.2749149799346924,
+        "by_tag": [
+          {
+            "tag": 0,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 7.662380957629147,
+            "feature_pair_distance": 2.723628282546997,
+            "reference_pair_distance": 5.674962997436523,
+            "within_spread": 0.4642365574836731,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 1,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 4.860097228367518,
+            "feature_pair_distance": 2.7629308700561523,
+            "reference_pair_distance": 4.394192218780518,
+            "within_spread": 0.581826388835907,
+            "train_feature_cluster_hist": [
+              0,
+              0,
+              9
+            ]
+          },
+          {
+            "tag": 2,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 13.657018026766245,
+            "feature_pair_distance": 2.878324270248413,
+            "reference_pair_distance": 7.841089725494385,
+            "within_spread": 0.34988337755203247,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 3,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 8.965251681831022,
+            "feature_pair_distance": 2.1890344619750977,
+            "reference_pair_distance": 6.768022537231445,
+            "within_spread": 0.3129315674304962,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 4,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 5.8038468805847705,
+            "feature_pair_distance": 2.84114933013916,
+            "reference_pair_distance": 5.342159271240234,
+            "within_spread": 0.5212172865867615,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 5,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 12.275953076160988,
+            "feature_pair_distance": 3.2269206047058105,
+            "reference_pair_distance": 7.2498369216918945,
+            "within_spread": 0.42064353823661804,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 6,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 8.01136400120544,
+            "feature_pair_distance": 2.814470052719116,
+            "reference_pair_distance": 5.982992649078369,
+            "within_spread": 0.44219842553138733,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 7,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 9.972056845294976,
+            "feature_pair_distance": 3.089292049407959,
+            "reference_pair_distance": 6.415470600128174,
+            "within_spread": 0.450421541929245,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 8,
+            "n": 9,
+            "true_classifier_hits": 5,
+            "class_cov_fro": 7.849835586272483,
+            "feature_pair_distance": 2.997061014175415,
+            "reference_pair_distance": 6.241177082061768,
+            "within_spread": 0.4620644748210907,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 9,
+            "n": 9,
+            "true_classifier_hits": 4,
+            "class_cov_fro": 7.109528975458049,
+            "feature_pair_distance": 3.587599754333496,
+            "reference_pair_distance": 5.6401543617248535,
+            "within_spread": 0.6060470938682556,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "M3_12": {
+        "n": 90,
+        "finite": 90,
+        "accuracy": 0.14444445073604584,
+        "kid": 1.2169458866119385,
+        "nearest_training_feature_median": 2.879074811935425,
+        "distinct_nearest_training": 13,
+        "pixel_duplicates_after_rounding": 0,
+        "outside_pixel_range": 0.23336167633533478,
+        "by_tag": [
+          {
+            "tag": 0,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 7.638366357414956,
+            "feature_pair_distance": 2.385472297668457,
+            "reference_pair_distance": 5.674962997436523,
+            "within_spread": 0.40934035181999207,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 1,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 4.969353950817995,
+            "feature_pair_distance": 2.13334321975708,
+            "reference_pair_distance": 4.394192218780518,
+            "within_spread": 0.4550386965274811,
+            "train_feature_cluster_hist": [
+              0,
+              0,
+              9
+            ]
+          },
+          {
+            "tag": 2,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 13.809077081465452,
+            "feature_pair_distance": 2.342528820037842,
+            "reference_pair_distance": 7.841089725494385,
+            "within_spread": 0.2857290804386139,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 3,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 9.332220941293757,
+            "feature_pair_distance": 1.5247130393981934,
+            "reference_pair_distance": 6.768022537231445,
+            "within_spread": 0.21747846901416779,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 4,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 5.849224623549571,
+            "feature_pair_distance": 2.3417716026306152,
+            "reference_pair_distance": 5.342159271240234,
+            "within_spread": 0.43324190378189087,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 5,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 12.648964588387148,
+            "feature_pair_distance": 2.22239089012146,
+            "reference_pair_distance": 7.2498369216918945,
+            "within_spread": 0.2900025248527527,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          },
+          {
+            "tag": 6,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 8.190795162172362,
+            "feature_pair_distance": 2.4068264961242676,
+            "reference_pair_distance": 5.982992649078369,
+            "within_spread": 0.38684627413749695,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 7,
+            "n": 9,
+            "true_classifier_hits": 0,
+            "class_cov_fro": 10.261439456950491,
+            "feature_pair_distance": 2.4785683155059814,
+            "reference_pair_distance": 6.415470600128174,
+            "within_spread": 0.3679008185863495,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 8,
+            "n": 9,
+            "true_classifier_hits": 9,
+            "class_cov_fro": 8.036601787775293,
+            "feature_pair_distance": 2.3480825424194336,
+            "reference_pair_distance": 6.241177082061768,
+            "within_spread": 0.37073856592178345,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 9,
+            "n": 9,
+            "true_classifier_hits": 4,
+            "class_cov_fro": 7.331925095411626,
+            "feature_pair_distance": 2.921525001525879,
+            "reference_pair_distance": 5.6401543617248535,
+            "within_spread": 0.5077107548713684,
+            "train_feature_cluster_hist": [
+              9,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "M4_3": {
+        "n": 90,
+        "finite": 90,
+        "accuracy": 0.4888888895511627,
+        "kid": 0.20447897911071777,
+        "nearest_training_feature_median": 3.1307849884033203,
+        "distinct_nearest_training": 68,
+        "pixel_duplicates_after_rounding": 0,
+        "outside_pixel_range": 0.02539682574570179,
+        "by_tag": [
+          {
+            "tag": 0,
+            "n": 9,
+            "true_classifier_hits": 5,
+            "class_cov_fro": 19.91140217766957,
+            "feature_pair_distance": 8.887057304382324,
+            "reference_pair_distance": 5.674962997436523,
+            "within_spread": 1.472712516784668,
+            "train_feature_cluster_hist": [
+              4,
+              2,
+              3
+            ]
+          },
+          {
+            "tag": 1,
+            "n": 9,
+            "true_classifier_hits": 3,
+            "class_cov_fro": 7.113151532797088,
+            "feature_pair_distance": 4.359414577484131,
+            "reference_pair_distance": 4.394192218780518,
+            "within_spread": 0.9327831268310547,
+            "train_feature_cluster_hist": [
+              2,
+              0,
+              7
+            ]
+          },
+          {
+            "tag": 2,
+            "n": 9,
+            "true_classifier_hits": 5,
+            "class_cov_fro": 17.861738370764137,
+            "feature_pair_distance": 7.965246200561523,
+            "reference_pair_distance": 7.841089725494385,
+            "within_spread": 0.9781558513641357,
+            "train_feature_cluster_hist": [
+              5,
+              4,
+              0
+            ]
+          },
+          {
+            "tag": 3,
+            "n": 9,
+            "true_classifier_hits": 1,
+            "class_cov_fro": 11.106443649033116,
+            "feature_pair_distance": 6.265869140625,
+            "reference_pair_distance": 6.768022537231445,
+            "within_spread": 0.8847796320915222,
+            "train_feature_cluster_hist": [
+              1,
+              8,
+              0
+            ]
+          },
+          {
+            "tag": 4,
+            "n": 9,
+            "true_classifier_hits": 5,
+            "class_cov_fro": 7.434233374710694,
+            "feature_pair_distance": 5.113224983215332,
+            "reference_pair_distance": 5.342159271240234,
+            "within_spread": 0.9114003777503967,
+            "train_feature_cluster_hist": [
+              8,
+              1,
+              0
+            ]
+          },
+          {
+            "tag": 5,
+            "n": 9,
+            "true_classifier_hits": 4,
+            "class_cov_fro": 10.632757042584906,
+            "feature_pair_distance": 5.857838153839111,
+            "reference_pair_distance": 7.2498369216918945,
+            "within_spread": 0.7612347602844238,
+            "train_feature_cluster_hist": [
+              5,
+              2,
+              2
+            ]
+          },
+          {
+            "tag": 6,
+            "n": 9,
+            "true_classifier_hits": 7,
+            "class_cov_fro": 10.475367069929248,
+            "feature_pair_distance": 5.912985801696777,
+            "reference_pair_distance": 5.982992649078369,
+            "within_spread": 0.9576945304870605,
+            "train_feature_cluster_hist": [
+              2,
+              7,
+              0
+            ]
+          },
+          {
+            "tag": 7,
+            "n": 9,
+            "true_classifier_hits": 2,
+            "class_cov_fro": 9.592287305918079,
+            "feature_pair_distance": 4.050217628479004,
+            "reference_pair_distance": 6.415470600128174,
+            "within_spread": 0.5837371349334717,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 8,
+            "n": 9,
+            "true_classifier_hits": 4,
+            "class_cov_fro": 11.694938051436015,
+            "feature_pair_distance": 7.479824542999268,
+            "reference_pair_distance": 6.241177082061768,
+            "within_spread": 1.1351323127746582,
+            "train_feature_cluster_hist": [
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "tag": 9,
+            "n": 9,
+            "true_classifier_hits": 8,
+            "class_cov_fro": 5.906554600161746,
+            "feature_pair_distance": 4.543453216552734,
+            "reference_pair_distance": 5.6401543617248535,
+            "within_spread": 0.7757772207260132,
+            "train_feature_cluster_hist": [
+              4,
+              0,
+              5
+            ]
+          }
+        ],
+        "missing_mae": 0.3081371486186981,
+        "missing_mse": 0.14971500635147095,
+        "class_mean_mae": 0.300275593996048,
+        "missing_zero_mae": 0.3758608102798462
+      },
+      "M4_12": {
+        "n": 90,
+        "finite": 90,
+        "accuracy": 0.5,
+        "kid": 0.19862103462219238,
+        "nearest_training_feature_median": 3.175119400024414,
+        "distinct_nearest_training": 69,
+        "pixel_duplicates_after_rounding": 0,
+        "outside_pixel_range": 0.026232993230223656,
+        "by_tag": [
+          {
+            "tag": 0,
+            "n": 9,
+            "true_classifier_hits": 5,
+            "class_cov_fro": 21.712420662247258,
+            "feature_pair_distance": 9.290179252624512,
+            "reference_pair_distance": 5.674962997436523,
+            "within_spread": 1.5384600162506104,
+            "train_feature_cluster_hist": [
+              3,
+              1,
+              5
+            ]
+          },
+          {
+            "tag": 1,
+            "n": 9,
+            "true_classifier_hits": 3,
+            "class_cov_fro": 7.971153059151592,
+            "feature_pair_distance": 4.663113117218018,
+            "reference_pair_distance": 4.394192218780518,
+            "within_spread": 0.9960331916809082,
+            "train_feature_cluster_hist": [
+              2,
+              0,
+              7
+            ]
+          },
+          {
+            "tag": 2,
+            "n": 9,
+            "true_classifier_hits": 5,
+            "class_cov_fro": 18.100365259887745,
+            "feature_pair_distance": 8.11660385131836,
+            "reference_pair_distance": 7.841089725494385,
+            "within_spread": 0.9971976280212402,
+            "train_feature_cluster_hist": [
+              5,
+              3,
+              1
+            ]
+          },
+          {
+            "tag": 3,
+            "n": 9,
+            "true_classifier_hits": 1,
+            "class_cov_fro": 11.920452093680176,
+            "feature_pair_distance": 6.53658390045166,
+            "reference_pair_distance": 6.768022537231445,
+            "within_spread": 0.9219474792480469,
+            "train_feature_cluster_hist": [
+              1,
+              8,
+              0
+            ]
+          },
+          {
+            "tag": 4,
+            "n": 9,
+            "true_classifier_hits": 6,
+            "class_cov_fro": 7.533702969796396,
+            "feature_pair_distance": 5.250384330749512,
+            "reference_pair_distance": 5.342159271240234,
+            "within_spread": 0.9391548037528992,
+            "train_feature_cluster_hist": [
+              7,
+              1,
+              1
+            ]
+          },
+          {
+            "tag": 5,
+            "n": 9,
+            "true_classifier_hits": 4,
+            "class_cov_fro": 10.401816728132014,
+            "feature_pair_distance": 5.9657301902771,
+            "reference_pair_distance": 7.2498369216918945,
+            "within_spread": 0.7723979949951172,
+            "train_feature_cluster_hist": [
+              5,
+              2,
+              2
+            ]
+          },
+          {
+            "tag": 6,
+            "n": 9,
+            "true_classifier_hits": 7,
+            "class_cov_fro": 10.633472800366027,
+            "feature_pair_distance": 6.091497421264648,
+            "reference_pair_distance": 5.982992649078369,
+            "within_spread": 0.987747848033905,
+            "train_feature_cluster_hist": [
+              2,
+              6,
+              1
+            ]
+          },
+          {
+            "tag": 7,
+            "n": 9,
+            "true_classifier_hits": 2,
+            "class_cov_fro": 9.621367062354373,
+            "feature_pair_distance": 4.162845134735107,
+            "reference_pair_distance": 6.415470600128174,
+            "within_spread": 0.5997687578201294,
+            "train_feature_cluster_hist": [
+              0,
+              9,
+              0
+            ]
+          },
+          {
+            "tag": 8,
+            "n": 9,
+            "true_classifier_hits": 4,
+            "class_cov_fro": 11.643578513553079,
+            "feature_pair_distance": 7.6247711181640625,
+            "reference_pair_distance": 6.241177082061768,
+            "within_spread": 1.1544901132583618,
+            "train_feature_cluster_hist": [
+              4,
+              5,
+              0
+            ]
+          },
+          {
+            "tag": 9,
+            "n": 9,
+            "true_classifier_hits": 8,
+            "class_cov_fro": 5.77283626915916,
+            "feature_pair_distance": 4.600780010223389,
+            "reference_pair_distance": 5.6401543617248535,
+            "within_spread": 0.7826900482177734,
+            "train_feature_cluster_hist": [
+              4,
+              0,
+              5
+            ]
+          }
+        ],
+        "missing_mae": 0.31032997369766235,
+        "missing_mse": 0.1514325886964798,
+        "class_mean_mae": 0.300275593996048,
+        "missing_zero_mae": 0.3758608102798462
+      }
+    },
+    "dynamics": {
+      "M1_3": {
+        "seconds": 0.5960554999765009,
+        "activity_steps": 156,
+        "dt": 0.019230769230769232,
+        "finite": 90,
+        "energy_median": 0.12462233752012253,
+        "speed_median": 0.01459526363760233
+      },
+      "M1_12": {
+        "seconds": 0.6040947000146843,
+        "activity_steps": 624,
+        "dt": 0.019230769230769232,
+        "finite": 90,
+        "energy_median": 0.025480106472969055,
+        "speed_median": 0.006575330160558224
+      },
+      "M2_latent_centers": [
+        [
+          [
+            -0.03805006295442581,
+            -0.16532403230667114,
+            -0.09739761054515839,
+            -0.08261247724294662,
+            -0.008013958111405373
+          ],
+          [
+            -0.09175542742013931,
+            -0.16685330867767334,
+            -0.16247470676898956,
+            -0.061038922518491745,
+            -0.20777274668216705
+          ],
+          [
+            -0.014111539348959923,
+            -0.12807799875736237,
+            -0.0029505323618650436,
+            -0.2125966101884842,
+            -0.19993416965007782
+          ]
+        ],
+        [
+          [
+            -0.07704706490039825,
+            -0.08415035903453827,
+            0.0668000727891922,
+            -0.04149366170167923,
+            -0.1816110461950302
+          ],
+          [
+            -0.18841736018657684,
+            -0.053838398307561874,
+            -0.05056321620941162,
+            -0.04147499427199364,
+            -0.23094221949577332
+          ],
+          [
+            -0.006797212176024914,
+            -0.02966420166194439,
+            0.04336855560541153,
+            -0.034963347017765045,
+            -0.08420079946517944
+          ]
+        ],
+        [
+          [
+            -0.06548448652029037,
+            -0.13357408344745636,
+            -0.021792473271489143,
+            -0.07139216363430023,
+            -0.16716457903385162
+          ],
+          [
+            -0.0747804343700409,
+            -0.10253600031137466,
+            -0.11650273203849792,
+            0.03984556719660759,
+            -0.054055653512477875
+          ],
+          [
+            -0.08689608424901962,
+            -0.18348704278469086,
+            -0.11465069651603699,
+            -0.014450257644057274,
+            -0.3071327209472656
+          ]
+        ],
+        [
+          [
+            -0.08665798604488373,
+            -0.03813038393855095,
+            -0.14701485633850098,
+            0.0059007760137319565,
+            -0.22184273600578308
+          ],
+          [
+            -0.03314303234219551,
+            0.054123200476169586,
+            -0.15123236179351807,
+            0.026925822719931602,
+            0.038776375353336334
+          ],
+          [
+            -0.0256753358989954,
+            -0.05274442955851555,
+            -0.058065589517354965,
+            -0.014825226739048958,
+            -0.0836760401725769
+          ]
+        ],
+        [
+          [
+            -0.13948075473308563,
+            -0.01306964736431837,
+            -0.15764561295509338,
+            -0.09769564121961594,
+            -0.1363566368818283
+          ],
+          [
+            -0.02631901018321514,
+            0.022831885144114494,
+            -0.07684412598609924,
+            -0.09522925317287445,
+            -0.08433374762535095
+          ],
+          [
+            -0.08932997286319733,
+            -0.10088573396205902,
+            -0.06570549309253693,
+            -0.09213749319314957,
+            -0.24544872343540192
+          ]
+        ],
+        [
+          [
+            -0.06337519735097885,
+            -0.07013901323080063,
+            -0.1712867170572281,
+            0.04040954262018204,
+            -0.1129169687628746
+          ],
+          [
+            -0.0014249886153265834,
+            0.03663008660078049,
+            -0.0931372120976448,
+            -0.08886799216270447,
+            -0.03207692876458168
+          ],
+          [
+            -0.04999351128935814,
+            -0.09094210714101791,
+            0.00872125942260027,
+            -0.135475754737854,
+            -0.21651418507099152
+          ]
+        ],
+        [
+          [
+            -0.08077962696552277,
+            -0.2047947347164154,
+            -0.04262353852391243,
+            -0.05519568547606468,
+            -0.1056833267211914
+          ],
+          [
+            -0.024282606318593025,
+            -0.15845784544944763,
+            -0.037461522966623306,
+            -0.032494429498910904,
+            0.0458940751850605
+          ],
+          [
+            -0.03233806788921356,
+            -0.11050567775964737,
+            0.0543607659637928,
+            -0.14689993858337402,
+            -0.1398409754037857
+          ]
+        ],
+        [
+          [
+            -0.04750937595963478,
+            -0.07406627386808395,
+            -0.03022184781730175,
+            -0.06759229302406311,
+            -0.19987145066261292
+          ],
+          [
+            0.01701515167951584,
+            0.032534170895814896,
+            -0.01607205905020237,
+            -0.07840865850448608,
+            -0.07513292133808136
+          ],
+          [
+            -0.04605976119637489,
+            -0.04526780918240547,
+            -0.03934980556368828,
+            -0.1146000325679779,
+            -0.08191198110580444
+          ]
+        ],
+        [
+          [
+            -0.02413276582956314,
+            0.035132959485054016,
+            -0.0848613753914833,
+            -0.04732075333595276,
+            0.02564113959670067
+          ],
+          [
+            -0.053215134888887405,
+            -0.03472859412431717,
+            -0.05895138531923294,
+            -0.09107214957475662,
+            -0.22707507014274597
+          ],
+          [
+            -0.09081943333148956,
+            -0.02004927396774292,
+            -0.17538334429264069,
+            0.008396334946155548,
+            -0.07044968008995056
+          ]
+        ],
+        [
+          [
+            -0.04080096632242203,
+            -0.021920572966337204,
+            -0.05393978953361511,
+            -0.06137171387672424,
+            -0.15917201340198517
+          ],
+          [
+            0.026931339874863625,
+            0.0730443000793457,
+            -0.04306364804506302,
+            -0.0859978199005127,
+            -0.04102525860071182
+          ],
+          [
+            -0.07344453036785126,
+            0.005867355037480593,
+            -0.11669734865427017,
+            -0.09977089613676071,
+            0.011353669688105583
+          ]
+        ]
+      ],
+      "M2_3": {
+        "seconds": 1.031237700022757,
+        "activity_steps": 204,
+        "dt": 0.014705882352941176,
+        "finite": 90,
+        "energy_median": 0.36599811911582947,
+        "speed_median": 0.02927987650036812
+      },
+      "M2_12": {
+        "seconds": 1.0314046000130475,
+        "activity_steps": 816,
+        "dt": 0.014705882352941176,
+        "finite": 90,
+        "energy_median": 0.3220827579498291,
+        "speed_median": 0.028086505830287933
+      },
+      "M3_3": {
+        "seconds": 1.020621299976483,
+        "activity_steps": 216,
+        "dt": 0.013888888888888888,
+        "finite": 90,
+        "energy_median": 0.3938482999801636,
+        "speed_median": 0.027850352227687836
+      },
+      "M3_12": {
+        "seconds": 1.0207888999721035,
+        "activity_steps": 864,
+        "dt": 0.013888888888888888,
+        "finite": 90,
+        "energy_median": 0.36065512895584106,
+        "speed_median": 0.026253655552864075
+      },
+      "M4_3": {
+        "seconds": 1.6001786999986507,
+        "activity_steps": 216,
+        "dt": 0.013888888888888888,
+        "finite": 90,
+        "energy_median": 5.738351821899414,
+        "speed_median": 0.03241483122110367
+      },
+      "M4_12": {
+        "seconds": 1.6003553999471478,
+        "activity_steps": 864,
+        "dt": 0.013888888888888888,
+        "finite": 90,
+        "energy_median": 5.730238914489746,
+        "speed_median": 0.029668111354112625
+      }
+    }
+  }
+]

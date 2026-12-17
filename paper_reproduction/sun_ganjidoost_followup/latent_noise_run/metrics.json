@@ -1,0 +1,155 @@
+[
+  {
+    "seed": 2500,
+    "condition": "zero",
+    "n": 183,
+    "correct": 1.0,
+    "outside": 0.0,
+    "wrong": 0.0,
+    "mode_counts": [
+      31,
+      31,
+      30,
+      30,
+      31,
+      30
+    ],
+    "coverage": 1.0
+  },
+  {
+    "seed": 2500,
+    "condition": "paper_sd",
+    "n": 183,
+    "correct": 0.994535519125683,
+    "outside": 0.00546448087431694,
+    "wrong": 0.0,
+    "mode_counts": [
+      31,
+      31,
+      30,
+      29,
+      31,
+      30
+    ],
+    "coverage": 1.0
+  },
+  {
+    "seed": 2500,
+    "condition": "legacy_sd",
+    "n": 183,
+    "correct": 0.14207650273224043,
+    "outside": 0.8524590163934426,
+    "wrong": 0.00546448087431694,
+    "mode_counts": [
+      8,
+      2,
+      4,
+      3,
+      6,
+      3
+    ],
+    "coverage": 1.0
+  },
+  {
+    "seed": 2501,
+    "condition": "zero",
+    "n": 183,
+    "correct": 1.0,
+    "outside": 0.0,
+    "wrong": 0.0,
+    "mode_counts": [
+      31,
+      31,
+      30,
+      30,
+      31,
+      30
+    ],
+    "coverage": 1.0
+  },
+  {
+    "seed": 2501,
+    "condition": "paper_sd",
+    "n": 183,
+    "correct": 0.9890710382513661,
+    "outside": 0.01092896174863388,
+    "wrong": 0.0,
+    "mode_counts": [
+      31,
+      29,
+      30,
+      30,
+      31,
+      30
+    ],
+    "coverage": 1.0
+  },
+  {
+    "seed": 2501,
+    "condition": "legacy_sd",
+    "n": 183,
+    "correct": 0.09289617486338798,
+    "outside": 0.9016393442622951,
+    "wrong": 0.00546448087431694,
+    "mode_counts": [
+      3,
+      2,
+      4,
+      3,
+      2,
+      3
+    ],
+    "coverage": 1.0
+  },
+  {
+    "seed": 2502,
+    "condition": "zero",
+    "n": 183,
+    "correct": 1.0,
+    "outside": 0.0,
+    "wrong": 0.0,
+    "mode_counts": [
+      31,
+      31,
+      30,
+      30,
+      31,
+      30
+    ],
+    "coverage": 1.0
+  },
+  {
+    "seed": 2502,
+    "condition": "paper_sd",
+    "n": 183,
+    "correct": 0.9890710382513661,
+    "outside": 0.01092896174863388,
+    "wrong": 0.0,
+    "mode_counts": [
+      30,
+      30,
+      30,
+      30,
+      31,
+      30
+    ],
+    "coverage": 1.0
+  },
+  {
+    "seed": 2502,
+    "condition": "legacy_sd",
+    "n": 183,
+    "correct": 0.1092896174863388,
+    "outside": 0.8852459016393442,
+    "wrong": 0.00546448087431694,
+    "mode_counts": [
+      2,
+      2,
+      4,
+      1,
+      6,
+      5
+    ],
+    "coverage": 1.0
+  }
+]

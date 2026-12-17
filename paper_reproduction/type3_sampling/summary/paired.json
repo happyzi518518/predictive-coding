@@ -1,0 +1,380 @@
+[
+  {
+    "schedule": "online",
+    "seed": 2500,
+    "before": "A",
+    "after": "B",
+    "draws": 288,
+    "rescued": 62,
+    "lost": 1
+  },
+  {
+    "schedule": "online",
+    "seed": 2500,
+    "before": "A",
+    "after": "C",
+    "draws": 288,
+    "rescued": 44,
+    "lost": 11
+  },
+  {
+    "schedule": "online",
+    "seed": 2500,
+    "before": "A",
+    "after": "D",
+    "draws": 288,
+    "rescued": 35,
+    "lost": 15
+  },
+  {
+    "schedule": "online",
+    "seed": 2500,
+    "before": "F_direct",
+    "after": "F_conditional_ls",
+    "draws": 288,
+    "rescued": 8,
+    "lost": 0
+  },
+  {
+    "schedule": "online",
+    "seed": 2500,
+    "before": "F_direct",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 8,
+    "lost": 0
+  },
+  {
+    "schedule": "online",
+    "seed": 2500,
+    "before": "F_conditional_ls",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 0
+  },
+  {
+    "schedule": "online",
+    "seed": 2500,
+    "before": "F_warm",
+    "after": "F_warm_plus_noise",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 120
+  },
+  {
+    "schedule": "online",
+    "seed": 2501,
+    "before": "A",
+    "after": "B",
+    "draws": 288,
+    "rescued": 49,
+    "lost": 1
+  },
+  {
+    "schedule": "online",
+    "seed": 2501,
+    "before": "A",
+    "after": "C",
+    "draws": 288,
+    "rescued": 59,
+    "lost": 6
+  },
+  {
+    "schedule": "online",
+    "seed": 2501,
+    "before": "A",
+    "after": "D",
+    "draws": 288,
+    "rescued": 80,
+    "lost": 11
+  },
+  {
+    "schedule": "online",
+    "seed": 2501,
+    "before": "F_direct",
+    "after": "F_conditional_ls",
+    "draws": 288,
+    "rescued": 1,
+    "lost": 0
+  },
+  {
+    "schedule": "online",
+    "seed": 2501,
+    "before": "F_direct",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 2,
+    "lost": 0
+  },
+  {
+    "schedule": "online",
+    "seed": 2501,
+    "before": "F_conditional_ls",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 1,
+    "lost": 0
+  },
+  {
+    "schedule": "online",
+    "seed": 2501,
+    "before": "F_warm",
+    "after": "F_warm_plus_noise",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 87
+  },
+  {
+    "schedule": "online",
+    "seed": 2502,
+    "before": "A",
+    "after": "B",
+    "draws": 288,
+    "rescued": 59,
+    "lost": 7
+  },
+  {
+    "schedule": "online",
+    "seed": 2502,
+    "before": "A",
+    "after": "C",
+    "draws": 288,
+    "rescued": 116,
+    "lost": 12
+  },
+  {
+    "schedule": "online",
+    "seed": 2502,
+    "before": "A",
+    "after": "D",
+    "draws": 288,
+    "rescued": 103,
+    "lost": 27
+  },
+  {
+    "schedule": "online",
+    "seed": 2502,
+    "before": "F_direct",
+    "after": "F_conditional_ls",
+    "draws": 288,
+    "rescued": 3,
+    "lost": 0
+  },
+  {
+    "schedule": "online",
+    "seed": 2502,
+    "before": "F_direct",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 5,
+    "lost": 0
+  },
+  {
+    "schedule": "online",
+    "seed": 2502,
+    "before": "F_conditional_ls",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 2,
+    "lost": 0
+  },
+  {
+    "schedule": "online",
+    "seed": 2502,
+    "before": "F_warm",
+    "after": "F_warm_plus_noise",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 69
+  },
+  {
+    "schedule": "staged",
+    "seed": 2500,
+    "before": "A",
+    "after": "B",
+    "draws": 288,
+    "rescued": 67,
+    "lost": 27
+  },
+  {
+    "schedule": "staged",
+    "seed": 2500,
+    "before": "A",
+    "after": "C",
+    "draws": 288,
+    "rescued": 92,
+    "lost": 51
+  },
+  {
+    "schedule": "staged",
+    "seed": 2500,
+    "before": "A",
+    "after": "D",
+    "draws": 288,
+    "rescued": 112,
+    "lost": 32
+  },
+  {
+    "schedule": "staged",
+    "seed": 2500,
+    "before": "F_direct",
+    "after": "F_conditional_ls",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 0
+  },
+  {
+    "schedule": "staged",
+    "seed": 2500,
+    "before": "F_direct",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "schedule": "staged",
+    "seed": 2500,
+    "before": "F_conditional_ls",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "schedule": "staged",
+    "seed": 2500,
+    "before": "F_warm",
+    "after": "F_warm_plus_noise",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 101
+  },
+  {
+    "schedule": "staged",
+    "seed": 2501,
+    "before": "A",
+    "after": "B",
+    "draws": 288,
+    "rescued": 70,
+    "lost": 6
+  },
+  {
+    "schedule": "staged",
+    "seed": 2501,
+    "before": "A",
+    "after": "C",
+    "draws": 288,
+    "rescued": 55,
+    "lost": 23
+  },
+  {
+    "schedule": "staged",
+    "seed": 2501,
+    "before": "A",
+    "after": "D",
+    "draws": 288,
+    "rescued": 51,
+    "lost": 24
+  },
+  {
+    "schedule": "staged",
+    "seed": 2501,
+    "before": "F_direct",
+    "after": "F_conditional_ls",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 0
+  },
+  {
+    "schedule": "staged",
+    "seed": 2501,
+    "before": "F_direct",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 2
+  },
+  {
+    "schedule": "staged",
+    "seed": 2501,
+    "before": "F_conditional_ls",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 2
+  },
+  {
+    "schedule": "staged",
+    "seed": 2501,
+    "before": "F_warm",
+    "after": "F_warm_plus_noise",
+    "draws": 288,
+    "rescued": 1,
+    "lost": 191
+  },
+  {
+    "schedule": "staged",
+    "seed": 2502,
+    "before": "A",
+    "after": "B",
+    "draws": 288,
+    "rescued": 73,
+    "lost": 11
+  },
+  {
+    "schedule": "staged",
+    "seed": 2502,
+    "before": "A",
+    "after": "C",
+    "draws": 288,
+    "rescued": 81,
+    "lost": 32
+  },
+  {
+    "schedule": "staged",
+    "seed": 2502,
+    "before": "A",
+    "after": "D",
+    "draws": 288,
+    "rescued": 66,
+    "lost": 38
+  },
+  {
+    "schedule": "staged",
+    "seed": 2502,
+    "before": "F_direct",
+    "after": "F_conditional_ls",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 0
+  },
+  {
+    "schedule": "staged",
+    "seed": 2502,
+    "before": "F_direct",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 0
+  },
+  {
+    "schedule": "staged",
+    "seed": 2502,
+    "before": "F_conditional_ls",
+    "after": "F_warm",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 0
+  },
+  {
+    "schedule": "staged",
+    "seed": 2502,
+    "before": "F_warm",
+    "after": "F_warm_plus_noise",
+    "draws": 288,
+    "rescued": 0,
+    "lost": 181
+  }
+]

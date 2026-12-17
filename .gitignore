@@ -1,0 +1,20 @@
+# Third-party research inputs used by the local replay.
+/paper_reproduction/data/
+/paper_reproduction/sources/*
+!/paper_reproduction/sources/SHA256.txt
+
+# Generated build files and interpreter caches.
+/paper_reproduction/dynamics.dll
+/paper_reproduction/dynamics.exp
+/paper_reproduction/dynamics.lib
+/paper_reproduction/dynamics.obj
+/course_presentation/.build/
+/course_presentation/design_v2/.work/
+/course_presentation/design_v2/preview/
+/course_presentation/design_v2/PREVIEW.png
+/course_presentation/design_v2/*previews.zip
+/course_presentation/design_v2/Generation_Source.zip
+/teaching_materials/.work/
+__pycache__/
+*.py[cod]
+~$*

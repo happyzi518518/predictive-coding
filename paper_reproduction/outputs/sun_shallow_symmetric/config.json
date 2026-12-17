@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    2010,
+    2011,
+    2012
+  ],
+  "dims": [
+    3,
+    2
+  ],
+  "epochs": 6,
+  "dt": 0.001,
+  "tau": 0.05,
+  "gamma": 0.1,
+  "batch": 20,
+  "steps_train": 4000,
+  "steps_generate": 10000,
+  "n_train": 200,
+  "draws_per_class": 150,
+  "symmetric_feedback": true
+}

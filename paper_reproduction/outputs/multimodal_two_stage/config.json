@@ -1,0 +1,18 @@
+{
+  "seeds": [
+    2500,
+    2501,
+    2502
+  ],
+  "epochs": 24,
+  "training_steps": 1600,
+  "generation_steps": 12000,
+  "draws_per_sd": 20,
+  "train_dt": 0.001,
+  "tau": 0.1,
+  "gamma": 0.2,
+  "weight_decay": 0.02,
+  "type_I_generation_activity_decay": 0.05,
+  "training_update": "freeze during inference then local step 0.1",
+  "cluster_membership": "distance within held-out mixture 95th percentile noise radius"
+}

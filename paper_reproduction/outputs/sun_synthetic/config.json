@@ -1,0 +1,19 @@
+{
+  "seeds": [
+    2020,
+    2021,
+    2022
+  ],
+  "activation": [
+    0,
+    1
+  ],
+  "epochs": 5,
+  "training_steps": 4000,
+  "classification_steps": 1500,
+  "generation_steps": 10000,
+  "draws": 67,
+  "linear_equilibrium_max_error": 8.348877145181177e-14,
+  "test_sampling": "same mixture, new draws",
+  "training_reset": "zero each sample"
+}
