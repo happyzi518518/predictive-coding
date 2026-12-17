@@ -1,0 +1,13 @@
+seed,type,condition,samples,finite,valid,endpoint_rms_median
+610,1,Tag only,40,0,0,
+610,2,Tag only,40,0,0,
+610,2,Tag and latent,40,0,0,
+610,3,Tag only,40,0,0,
+611,1,Tag only,40,0,0,
+611,2,Tag only,40,0,0,
+611,2,Tag and latent,40,0,0,
+611,3,Tag only,40,0,0,
+612,1,Tag only,40,0,0,
+612,2,Tag only,40,0,0,
+612,2,Tag and latent,40,0,0,
+612,3,Tag only,40,0,0,

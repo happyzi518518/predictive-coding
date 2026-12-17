@@ -1,0 +1,49 @@
+{
+  "command": [
+    "paper_reproduction/type3_followup/reproduce.py",
+    "--out",
+    "paper_reproduction/type3_followup/reproduction"
+  ],
+  "seeds": [
+    2500,
+    2501,
+    2502
+  ],
+  "schedules": {
+    "online": [
+      10,
+      false,
+      "multimodal_checked_synthetic"
+    ],
+    "staged": [
+      24,
+      true,
+      "multimodal_two_stage"
+    ]
+  },
+  "dims": [
+    20,
+    3,
+    5
+  ],
+  "data_code": "../multimodal.py::dataset",
+  "graph_code": "../multimodal.py::graph(3)",
+  "train_seconds_per_batch": 1.6,
+  "batch": 20,
+  "gamma": 0.2,
+  "tau": 0.1,
+  "dt": 0.001,
+  "weight_decay": 0.02,
+  "error_leak": 1.0,
+  "activity_decay": 0.0,
+  "inference_seconds": 12,
+  "init_scales": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "repeats_per_nonzero_scale_per_tag": 20,
+  "weight_and_order_seed_offset": 632,
+  "generation_seed_offset": 749
+}

@@ -1,0 +1,39 @@
+{
+  "command": [
+    "paper_reproduction/sun_ganjidoost_followup/author_mnist.py",
+    "--seconds",
+    "6",
+    "--out",
+    "paper_reproduction/sun_ganjidoost_followup/author_mnist_replay"
+  ],
+  "seed": 3856,
+  "checkpoint": "sources\\peBogacz-master\\python\\MNIST50K_W05v01_tanh_10e.npy",
+  "sha256": "f64ad8715e3c39106780c166acbde34208734730722d1f19ee6ef64d0e66a9f2",
+  "seconds": 6.0,
+  "dt": 0.002,
+  "activity_decay": [
+    0,
+    0.01,
+    0.05
+  ],
+  "tau": [
+    0.07999999821186066,
+    0.07999999821186066,
+    0.07999999821186066,
+    0.07999999821186066
+  ],
+  "sizes": [
+    10,
+    600,
+    600,
+    784
+  ],
+  "activation": [
+    "tanh",
+    "tanh",
+    "tanh"
+  ],
+  "reference": "First 50,000 raw IDX train images; exact author split/order not established",
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.3"
+}

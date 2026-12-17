@@ -1,0 +1,167 @@
+{
+  "command": [
+    "paper_reproduction/type3_sampling/sampling.py",
+    "--reuse-noise-validation",
+    "paper_reproduction/type3_sampling/run_01",
+    "--out",
+    "paper_reproduction/type3_sampling/run_02"
+  ],
+  "training": "reuse frozen six checkpoints",
+  "seeds": [
+    2500,
+    2501,
+    2502
+  ],
+  "dt": 0.02,
+  "budget": 60,
+  "noise_kick": 0.1,
+  "selected_noise_by_validation": "max correct, then minimum mean sliced W2",
+  "noise_grid": [
+    [
+      "fixed",
+      "input",
+      0.5
+    ],
+    [
+      "fixed",
+      "input",
+      1.5
+    ],
+    [
+      "fixed",
+      "input",
+      3.0
+    ],
+    [
+      "fixed",
+      "latent",
+      0.5
+    ],
+    [
+      "fixed",
+      "latent",
+      1.5
+    ],
+    [
+      "fixed",
+      "latent",
+      3.0
+    ],
+    [
+      "fixed",
+      "both",
+      0.5
+    ],
+    [
+      "fixed",
+      "both",
+      1.5
+    ],
+    [
+      "fixed",
+      "both",
+      3.0
+    ],
+    [
+      "linear",
+      "input",
+      0.5
+    ],
+    [
+      "linear",
+      "input",
+      1.5
+    ],
+    [
+      "linear",
+      "input",
+      3.0
+    ],
+    [
+      "linear",
+      "latent",
+      0.5
+    ],
+    [
+      "linear",
+      "latent",
+      1.5
+    ],
+    [
+      "linear",
+      "latent",
+      3.0
+    ],
+    [
+      "linear",
+      "both",
+      0.5
+    ],
+    [
+      "linear",
+      "both",
+      1.5
+    ],
+    [
+      "linear",
+      "both",
+      3.0
+    ],
+    [
+      "exp",
+      "input",
+      0.5
+    ],
+    [
+      "exp",
+      "input",
+      1.5
+    ],
+    [
+      "exp",
+      "input",
+      3.0
+    ],
+    [
+      "exp",
+      "latent",
+      0.5
+    ],
+    [
+      "exp",
+      "latent",
+      1.5
+    ],
+    [
+      "exp",
+      "latent",
+      3.0
+    ],
+    [
+      "exp",
+      "both",
+      0.5
+    ],
+    [
+      "exp",
+      "both",
+      1.5
+    ],
+    [
+      "exp",
+      "both",
+      3.0
+    ]
+  ],
+  "latent_fit_time": 6,
+  "train_modes_used_only_for_oracle": true,
+  "restart_candidates": 4,
+  "restart_selection": "minimum unweighted sum of squared residuals",
+  "validation_real_per_mode": 80,
+  "test_real_per_mode": 120,
+  "independent_real_seed_offset": 89120,
+  "validation_draws_per_tag": 18,
+  "test_draws_per_tag": 96,
+  "cached_nonlatent_validation": "paper_reproduction\\type3_sampling\\run_01",
+  "directions": 64
+}

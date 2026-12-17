@@ -1,0 +1,58 @@
+[
+  {
+    "png": "00_overview/Fig01_task.png",
+    "title": "PCN architectures"
+  },
+  {
+    "png": "01_classmate_discriminative/Fig02_cifar_discriminative.png",
+    "title": "Discriminative inversion"
+  },
+  {
+    "png": "01_classmate_discriminative/Fig03_cifar_energy_score.png",
+    "title": "Inversion dynamics"
+  },
+  {
+    "png": "02_classmate_generative/Fig04_cifar_comparison.png",
+    "title": "CIFAR-10 model comparison"
+  },
+  {
+    "png": "02_classmate_generative/Fig05_cifar_generative_trajectory.png",
+    "title": "Generative PCN trajectories"
+  },
+  {
+    "png": "03_sun/Fig06_sun_decay.png",
+    "title": "Weight and activity decay"
+  },
+  {
+    "png": "03_sun/Fig07_sun_mnist.png",
+    "title": "MNIST decay ablation"
+  },
+  {
+    "png": "04_multimodal_problem/Fig08_single_vs_two_modes.png",
+    "title": "Unimodal and bimodal classes"
+  },
+  {
+    "png": "05_ganjidoost/Fig09_type_models.png",
+    "title": "PCN Types I–III"
+  },
+  {
+    "png": "05_ganjidoost/Fig10_mnist_fidelity.png",
+    "title": "MNIST generation by PCN type"
+  },
+  {
+    "png": "06_our_extensions/Fig11_type3_access.png",
+    "title": "Access to stable modes"
+  },
+  {
+    "png": "06_our_extensions/Fig12_sampling.png",
+    "title": "Sampling strategies"
+  },
+  {
+    "png": "06_our_extensions/Fig13_mnist_trajectory.png",
+    "title": "Paired MNIST trajectories"
+  },
+  {
+    "png": "06_our_extensions/Fig14_mnist_diversity.png",
+    "title": "MNIST accuracy and spread"
+  }
+]

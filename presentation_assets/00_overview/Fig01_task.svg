@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="542.88pt" height="207.36pt" viewBox="0 0 542.88 207.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-17T14:43:26.485446</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 207.36 
+L 542.88 207.36 
+L 542.88 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 159.507273 68.04 
+Q 183.472176 68.04 206.095438 68.04 
+" clip-path="url(#paca98cf5be)" style="fill: none; stroke: #15756f; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 197.295438 63.64 
+L 206.095438 68.04 
+L 197.295438 72.44 
+z
+" clip-path="url(#paca98cf5be)" style="fill: #15756f; stroke: #15756f; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 335.440713 68.04 
+Q 359.405616 68.04 382.028878 68.04 
+" clip-path="url(#paca98cf5be)" style="fill: none; stroke: #15756f; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 373.228878 63.64 
+L 382.028878 68.04 
+L 373.228878 72.44 
+z
+" clip-path="url(#paca98cf5be)" style="fill: #15756f; stroke: #15756f; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 159.507273 149.04 
+Q 183.472176 149.04 206.095438 149.04 
+" clip-path="url(#paca98cf5be)" style="fill: none; stroke: #675398; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 197.295438 144.64 
+L 206.095438 149.04 
+L 197.295438 153.44 
+z
+" clip-path="url(#paca98cf5be)" style="fill: #675398; stroke: #675398; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 335.440713 149.04 
+Q 359.405616 149.04 382.028878 149.04 
+" clip-path="url(#paca98cf5be)" style="fill: none; stroke: #675398; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 373.228878 144.64 
+L 382.028878 149.04 
+L 373.228878 153.44 
+z
+" clip-path="url(#paca98cf5be)" style="fill: #675398; stroke: #675398; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #15756f" x="11.7792" y="35.64" transform="rotate(-0 11.7792 35.64)">Discriminative PCN</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_6">
+     <path d="M 79.113413 80.28 
+L 124.617788 80.28 
+Q 126.897788 80.28 126.897788 78 
+L 126.897788 58.08 
+Q 126.897788 55.8 124.617788 55.8 
+L 79.113413 55.8 
+Q 76.833413 55.8 76.833413 58.08 
+L 76.833413 78 
+Q 76.833413 80.28 79.113413 80.28 
+z
+" style="fill: #e7edf2"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172538" x="101.8656" y="71.157187" transform="rotate(-0 101.8656 71.157187)">Image</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_7">
+     <path d="M 229.082813 80.280469 
+L 313.797188 80.280469 
+Q 316.077188 80.280469 316.077188 78.000469 
+L 316.077188 58.079531 
+Q 316.077188 55.799531 313.797188 55.799531 
+L 229.082813 55.799531 
+Q 226.802813 55.799531 226.802813 58.079531 
+L 226.802813 78.000469 
+Q 226.802813 80.280469 229.082813 80.280469 
+z
+" style="fill: #e7edf2"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172538" x="271.44" y="71.157656" transform="rotate(-0 271.44 71.157656)">Hidden state</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_8">
+     <path d="M 420.866588 80.280469 
+L 461.162213 80.280469 
+Q 463.442213 80.280469 463.442213 78.000469 
+L 463.442213 58.079531 
+Q 463.442213 55.799531 461.162213 55.799531 
+L 420.866588 55.799531 
+Q 418.586588 55.799531 418.586588 58.079531 
+L 418.586588 78.000469 
+Q 418.586588 80.280469 420.866588 80.280469 
+z
+" style="fill: #e7edf2"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172538" x="441.0144" y="71.157656" transform="rotate(-0 441.0144 71.157656)">Label</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #15756f" x="441.0144" y="91.368" transform="rotate(-0 441.0144 91.368)">Clamped label</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #675398" x="11.7792" y="116.64" transform="rotate(-0 11.7792 116.64)">Generative PCN</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_9">
+     <path d="M 81.717788 161.280469 
+L 122.013413 161.280469 
+Q 124.293413 161.280469 124.293413 159.000469 
+L 124.293413 139.079531 
+Q 124.293413 136.799531 122.013413 136.799531 
+L 81.717788 136.799531 
+Q 79.437788 136.799531 79.437788 139.079531 
+L 79.437788 159.000469 
+Q 79.437788 161.280469 81.717788 161.280469 
+z
+" style="fill: #e7edf2"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172538" x="101.8656" y="152.157656" transform="rotate(-0 101.8656 152.157656)">Label</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_10">
+     <path d="M 229.082813 161.280469 
+L 313.797188 161.280469 
+Q 316.077188 161.280469 316.077188 159.000469 
+L 316.077188 139.079531 
+Q 316.077188 136.799531 313.797188 136.799531 
+L 229.082813 136.799531 
+Q 226.802813 136.799531 226.802813 139.079531 
+L 226.802813 159.000469 
+Q 226.802813 161.280469 229.082813 161.280469 
+z
+" style="fill: #e7edf2"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172538" x="271.44" y="152.157656" transform="rotate(-0 271.44 152.157656)">Hidden state</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_11">
+     <path d="M 418.262213 161.28 
+L 463.766588 161.28 
+Q 466.046588 161.28 466.046588 159 
+L 466.046588 139.08 
+Q 466.046588 136.8 463.766588 136.8 
+L 418.262213 136.8 
+Q 415.982213 136.8 415.982213 139.08 
+L 415.982213 159 
+Q 415.982213 161.28 418.262213 161.28 
+z
+" style="fill: #e7edf2"/>
+    </g>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172538" x="441.0144" y="152.157187" transform="rotate(-0 441.0144 152.157187)">Image</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #675398" x="101.8656" y="172.368" transform="rotate(-0 101.8656 172.368)">Clamped label</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paca98cf5be">
+   <rect x="6.48" y="6.48" width="529.92" height="194.4"/>
+  </clipPath>
+ </defs>
+</svg>

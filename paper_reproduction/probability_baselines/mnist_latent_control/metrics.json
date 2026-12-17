@@ -1,0 +1,92 @@
+[
+  {
+    "seed": 610,
+    "time": 30,
+    "n": 30,
+    "matched": 17,
+    "mismatched": 21,
+    "rescued": 0,
+    "worsened": 4
+  },
+  {
+    "seed": 610,
+    "time": 90,
+    "n": 30,
+    "matched": 22,
+    "mismatched": 25,
+    "rescued": 2,
+    "worsened": 5
+  },
+  {
+    "seed": 611,
+    "time": 30,
+    "n": 30,
+    "matched": 9,
+    "mismatched": 9,
+    "rescued": 0,
+    "worsened": 0
+  },
+  {
+    "seed": 611,
+    "time": 90,
+    "n": 30,
+    "matched": 24,
+    "mismatched": 24,
+    "rescued": 0,
+    "worsened": 0
+  },
+  {
+    "seed": 612,
+    "time": 30,
+    "n": 30,
+    "matched": 18,
+    "mismatched": 18,
+    "rescued": 0,
+    "worsened": 0
+  },
+  {
+    "seed": 612,
+    "time": 90,
+    "n": 30,
+    "matched": 21,
+    "mismatched": 21,
+    "rescued": 0,
+    "worsened": 0
+  },
+  {
+    "seed": 613,
+    "time": 30,
+    "n": 30,
+    "matched": 16,
+    "mismatched": 15,
+    "rescued": 1,
+    "worsened": 0
+  },
+  {
+    "seed": 613,
+    "time": 90,
+    "n": 30,
+    "matched": 21,
+    "mismatched": 21,
+    "rescued": 0,
+    "worsened": 0
+  },
+  {
+    "seed": 614,
+    "time": 30,
+    "n": 30,
+    "matched": 26,
+    "mismatched": 26,
+    "rescued": 1,
+    "worsened": 1
+  },
+  {
+    "seed": 614,
+    "time": 90,
+    "n": 30,
+    "matched": 25,
+    "mismatched": 26,
+    "rescued": 1,
+    "worsened": 2
+  }
+]

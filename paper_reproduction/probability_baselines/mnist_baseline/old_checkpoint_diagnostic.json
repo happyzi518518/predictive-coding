@@ -1,0 +1,146 @@
+[
+  {
+    "seed": 610,
+    "kind": 1,
+    "results": {
+      "euler": {
+        "dt": 0.0005,
+        "finite": 10,
+        "amplitude": 4.151057985875943e+29
+      },
+      "split": {
+        "dt": 0.0024509803921568627,
+        "finite": 10,
+        "amplitude": 3.549271821975708
+      }
+    }
+  },
+  {
+    "seed": 610,
+    "kind": 2,
+    "results": {
+      "euler": {
+        "dt": 0.0005,
+        "finite": 10,
+        "amplitude": 5.27555431519528e+29
+      },
+      "split": {
+        "dt": 0.002136752136752137,
+        "finite": 10,
+        "amplitude": 0.7953845858573914
+      }
+    }
+  },
+  {
+    "seed": 610,
+    "kind": 3,
+    "results": {
+      "euler": {
+        "dt": 0.0005,
+        "finite": 10,
+        "amplitude": 2.7774830809428776e+29
+      },
+      "split": {
+        "dt": 0.0021551724137931034,
+        "finite": 10,
+        "amplitude": 0.7629896998405457
+      }
+    }
+  },
+  {
+    "seed": 611,
+    "kind": 1,
+    "results": {
+      "euler": {
+        "dt": 0.0005,
+        "finite": 0,
+        "amplitude": null
+      },
+      "split": {
+        "dt": 0.0022123893805309734,
+        "finite": 10,
+        "amplitude": 3.6253316402435303
+      }
+    }
+  },
+  {
+    "seed": 611,
+    "kind": 2,
+    "results": {
+      "euler": {
+        "dt": 0.0005,
+        "finite": 0,
+        "amplitude": null
+      },
+      "split": {
+        "dt": 0.0020161290322580645,
+        "finite": 10,
+        "amplitude": 1.0126559734344482
+      }
+    }
+  },
+  {
+    "seed": 611,
+    "kind": 3,
+    "results": {
+      "euler": {
+        "dt": 0.0005,
+        "finite": 0,
+        "amplitude": null
+      },
+      "split": {
+        "dt": 0.002,
+        "finite": 10,
+        "amplitude": 0.9438425898551941
+      }
+    }
+  },
+  {
+    "seed": 612,
+    "kind": 1,
+    "results": {
+      "euler": {
+        "dt": 0.0005,
+        "finite": 10,
+        "amplitude": 7.693996188277449e+32
+      },
+      "split": {
+        "dt": 0.0023584905660377358,
+        "finite": 10,
+        "amplitude": 3.863506555557251
+      }
+    }
+  },
+  {
+    "seed": 612,
+    "kind": 2,
+    "results": {
+      "euler": {
+        "dt": 0.0005,
+        "finite": 10,
+        "amplitude": 8.700849960429427e+32
+      },
+      "split": {
+        "dt": 0.0020833333333333333,
+        "finite": 10,
+        "amplitude": 2.710289716720581
+      }
+    }
+  },
+  {
+    "seed": 612,
+    "kind": 3,
+    "results": {
+      "euler": {
+        "dt": 0.0005,
+        "finite": 10,
+        "amplitude": 8.739345253376055e+32
+      },
+      "split": {
+        "dt": 0.002066115702479339,
+        "finite": 10,
+        "amplitude": 0.5718798041343689
+      }
+    }
+  }
+]

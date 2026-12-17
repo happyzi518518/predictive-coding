@@ -1,0 +1,19 @@
+{
+  "seeds": [
+    2020
+  ],
+  "activation": [
+    0
+  ],
+  "epochs": 1,
+  "training_steps": 100,
+  "classification_steps": 150,
+  "generation_steps": 250,
+  "draws": 3,
+  "linear_equilibrium_max_error": 8.348877145181177e-14,
+  "test_sampling": "same mixture, new draws",
+  "blackout": 20,
+  "training_reset": "zero each batch",
+  "batch": 20,
+  "independent_feedback": true
+}

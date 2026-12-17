@@ -1,0 +1,19 @@
+{
+  "baseline": "paper_reproduction\\probability_baselines\\mnist_baseline",
+  "decay": 0.05,
+  "seeds": [
+    610,
+    611,
+    612,
+    613,
+    614
+  ],
+  "draws_per_digit": 12,
+  "full_times": [
+    3,
+    12,
+    30
+  ],
+  "long_time": 90,
+  "long_draws_per_digit": 3
+}

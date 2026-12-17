@@ -1,0 +1,1006 @@
+{
+  "sun": [
+    {
+      "seed": 2500,
+      "wd": 0.0,
+      "ad": 0.0,
+      "training_analytic_max_delta": 2.6423307986078726e-14,
+      "generation_analytic_max_delta": 1.887379141862766e-14,
+      "distance": 0.8208259045395092,
+      "within_tag_rms": 0.520181608598955,
+      "residual_energy": 6.925632452597195e-30,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 0.9983846153966638
+    },
+    {
+      "seed": 2500,
+      "wd": 0.0,
+      "ad": 0.05,
+      "training_analytic_max_delta": 2.6423307986078726e-14,
+      "generation_analytic_max_delta": 3.728697461902186e-09,
+      "distance": 0.4656559315598241,
+      "within_tag_rms": 1.0668249279071901e-09,
+      "residual_energy": 0.0015821157299108026,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 0.9983846153966638
+    },
+    {
+      "seed": 2500,
+      "wd": 0.05,
+      "ad": 0.0,
+      "training_analytic_max_delta": 2.4357174290001726e-07,
+      "generation_analytic_max_delta": 5.978550987606468e-14,
+      "distance": 0.765472638873053,
+      "within_tag_rms": 0.5384547302795892,
+      "residual_energy": 2.0207714224742392e-29,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 3.0483597187135864e-07
+    },
+    {
+      "seed": 2500,
+      "wd": 0.05,
+      "ad": 0.05,
+      "training_analytic_max_delta": 2.4357174290001726e-07,
+      "generation_analytic_max_delta": 4.808216769180973e-09,
+      "distance": 0.057063907430319916,
+      "within_tag_rms": 1.1043007665799299e-09,
+      "residual_energy": 0.0028600501735689754,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 3.0483597187135864e-07
+    },
+    {
+      "seed": 2501,
+      "wd": 0.0,
+      "ad": 0.0,
+      "training_analytic_max_delta": 2.7533531010703882e-14,
+      "generation_analytic_max_delta": 3.419486915845482e-14,
+      "distance": 0.8273427406644702,
+      "within_tag_rms": 0.5798602756743322,
+      "residual_energy": 1.0389150956433341e-29,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 0.9173656172021212
+    },
+    {
+      "seed": 2501,
+      "wd": 0.0,
+      "ad": 0.05,
+      "training_analytic_max_delta": 2.7533531010703882e-14,
+      "generation_analytic_max_delta": 4.4917561892177105e-09,
+      "distance": 0.45352248407243545,
+      "within_tag_rms": 1.1892181379120641e-09,
+      "residual_energy": 0.0018239889179423312,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 0.9173656172021212
+    },
+    {
+      "seed": 2501,
+      "wd": 0.05,
+      "ad": 0.0,
+      "training_analytic_max_delta": 1.9815678396761793e-07,
+      "generation_analytic_max_delta": 4.055089597443384e-14,
+      "distance": 0.8275286905776412,
+      "within_tag_rms": 0.5794351902761222,
+      "residual_energy": 2.281195435419577e-29,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 2.8009850618291645e-07
+    },
+    {
+      "seed": 2501,
+      "wd": 0.05,
+      "ad": 0.05,
+      "training_analytic_max_delta": 1.9815678396761793e-07,
+      "generation_analytic_max_delta": 5.140761871746946e-09,
+      "distance": 0.05706390743012412,
+      "within_tag_rms": 1.1883462984153591e-09,
+      "residual_energy": 0.0028600501735690865,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 2.8009850618291645e-07
+    },
+    {
+      "seed": 2502,
+      "wd": 0.0,
+      "ad": 0.0,
+      "training_analytic_max_delta": 6.701930677088797e-14,
+      "generation_analytic_max_delta": 2.1538326677728037e-14,
+      "distance": 0.9168438005459063,
+      "within_tag_rms": 0.5439506600611906,
+      "residual_energy": 7.953629084133296e-30,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 1.1710769714650793
+    },
+    {
+      "seed": 2502,
+      "wd": 0.0,
+      "ad": 0.05,
+      "training_analytic_max_delta": 6.701930677088797e-14,
+      "generation_analytic_max_delta": 4.719544810516396e-09,
+      "distance": 0.5284539397796154,
+      "within_tag_rms": 1.1155721635416857e-09,
+      "residual_energy": 0.0011699808646848386,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 1.1710769714650793
+    },
+    {
+      "seed": 2502,
+      "wd": 0.05,
+      "ad": 0.0,
+      "training_analytic_max_delta": 3.165640812818893e-07,
+      "generation_analytic_max_delta": 3.802687331688759e-14,
+      "distance": 0.7841329755274453,
+      "within_tag_rms": 0.5547514759339568,
+      "residual_energy": 1.752654922497617e-29,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 3.5756399001971697e-07
+    },
+    {
+      "seed": 2502,
+      "wd": 0.05,
+      "ad": 0.05,
+      "training_analytic_max_delta": 3.165640812818893e-07,
+      "generation_analytic_max_delta": 5.0572532273029935e-09,
+      "distance": 0.057063907430868574,
+      "within_tag_rms": 1.1377232115422078e-09,
+      "residual_energy": 0.002860050173568689,
+      "classification_accuracy": 1.0,
+      "learned_null_weight": 3.5756399001971697e-07
+    }
+  ],
+  "legacy_type_i": [
+    {
+      "seed": 2500,
+      "setting": "single",
+      "radius": 1.661368223255812,
+      "checkpoint": "outputs\\multimodal_single_mode_sensitivity\\weights_2500.npz",
+      "endpoint_gradient_max": 2.0816681711721685e-17,
+      "mean_saved_to_endpoint": 0.019581429005606776,
+      "saved": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0
+        ],
+        "distance": 2.86270892931087
+      },
+      "analytic": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0
+        ],
+        "distance": 2.862541006027778
+      }
+    },
+    {
+      "seed": 2500,
+      "setting": "multi",
+      "radius": 1.661368223255812,
+      "checkpoint": "outputs\\multimodal_two_stage\\model_2500_1.npz",
+      "endpoint_gradient_max": 2.42861286636753e-17,
+      "mean_saved_to_endpoint": 0.019718873865552967,
+      "saved": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "distance": 2.933574588684287
+      },
+      "analytic": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "distance": 2.933081375475886
+      }
+    },
+    {
+      "seed": 2501,
+      "setting": "single",
+      "radius": 1.6643845606005774,
+      "checkpoint": "outputs\\multimodal_single_mode_sensitivity\\weights_2501.npz",
+      "endpoint_gradient_max": 6.938893903907228e-18,
+      "mean_saved_to_endpoint": 0.019758085485046907,
+      "saved": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0
+        ],
+        "distance": 3.216307332323114
+      },
+      "analytic": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0
+        ],
+        "distance": 3.2162470750356578
+      }
+    },
+    {
+      "seed": 2501,
+      "setting": "multi",
+      "radius": 1.6643845606005774,
+      "checkpoint": "outputs\\multimodal_two_stage\\model_2501_1.npz",
+      "endpoint_gradient_max": 2.7755575615628914e-17,
+      "mean_saved_to_endpoint": 0.019874880852999807,
+      "saved": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "distance": 3.3425100705271786
+      },
+      "analytic": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "distance": 3.34283255284063
+      }
+    },
+    {
+      "seed": 2502,
+      "setting": "single",
+      "radius": 1.681723829470489,
+      "checkpoint": "outputs\\multimodal_single_mode_sensitivity\\weights_2502.npz",
+      "endpoint_gradient_max": 3.469446951953614e-17,
+      "mean_saved_to_endpoint": 0.01971673879884512,
+      "saved": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0
+        ],
+        "distance": 2.285579279162205
+      },
+      "analytic": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0
+        ],
+        "distance": 2.285753741797135
+      }
+    },
+    {
+      "seed": 2502,
+      "setting": "multi",
+      "radius": 1.681723829470489,
+      "checkpoint": "outputs\\multimodal_two_stage\\model_2502_1.npz",
+      "endpoint_gradient_max": 1.3877787807814457e-17,
+      "mean_saved_to_endpoint": 0.019745523478184382,
+      "saved": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "distance": 3.030717952965839
+      },
+      "analytic": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "distance": 3.0309232407033058
+      }
+    }
+  ],
+  "paired_modes": [
+    {
+      "mode_counts_true": [
+        0.5,
+        0.5
+      ],
+      "radius": 0.4621763285745125,
+      "modes_per_tag": 1,
+      "heldout_real": {
+        "correct": 0.945,
+        "wrong": 0.0,
+        "outside": 0.055,
+        "coverage": 1.0,
+        "mode_counts": [
+          189,
+          189
+        ],
+        "distance": 0.2842413967171924
+      },
+      "classification_accuracy": 1.0,
+      "generated": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0
+        ],
+        "distance": 0.5944603009306002
+      }
+    },
+    {
+      "mode_counts_true": [
+        0.5,
+        0.5
+      ],
+      "radius": 0.4621763285745125,
+      "modes_per_tag": 2,
+      "heldout_real": {
+        "correct": 0.95125,
+        "wrong": 0.0,
+        "outside": 0.04875,
+        "coverage": 1.0,
+        "mode_counts": [
+          190,
+          190,
+          187,
+          194
+        ],
+        "distance": 0.2881517424043593
+      },
+      "classification_accuracy": 1.0,
+      "generated": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "outside": 1.0,
+        "coverage": 0.0,
+        "mode_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "distance": 1.5316329978427006
+      }
+    }
+  ],
+  "pchn": [
+    {
+      "seed": 2500,
+      "start": "near",
+      "simulated_seconds": 0.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": 0,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.709303040918223,
+      "prediction_error_rms": 0.976597680230862,
+      "speed_rms_median": 6.852909850137233,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2500,
+      "start": "near",
+      "simulated_seconds": 1.0,
+      "hits": 4,
+      "draws": 40,
+      "correct_cued": 4,
+      "mode_counts": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.6871556589587879,
+      "prediction_error_rms": 0.07418494302081846,
+      "speed_rms_median": 0.19390310397884847,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2500,
+      "start": "near",
+      "simulated_seconds": 10.0,
+      "hits": 4,
+      "draws": 40,
+      "correct_cued": 4,
+      "mode_counts": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.6219060758623661,
+      "prediction_error_rms": 0.018483987187189733,
+      "speed_rms_median": 0.010419641676090484,
+      "near_stationary": 3
+    },
+    {
+      "seed": 2500,
+      "start": "near",
+      "simulated_seconds": 30.0,
+      "hits": 4,
+      "draws": 40,
+      "correct_cued": 4,
+      "mode_counts": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.57870652379625,
+      "prediction_error_rms": 0.012299620878075441,
+      "speed_rms_median": 0.005374205142605075,
+      "near_stationary": 7
+    },
+    {
+      "seed": 2500,
+      "start": "random",
+      "simulated_seconds": 0.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 1.2975647538281498,
+      "prediction_error_rms": 1.1047243637516306,
+      "speed_rms_median": 7.829714192061642,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2500,
+      "start": "random",
+      "simulated_seconds": 1.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.8298717817444722,
+      "prediction_error_rms": 0.02964839737416865,
+      "speed_rms_median": 0.07553274179177119,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2500,
+      "start": "random",
+      "simulated_seconds": 10.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.7569516683792766,
+      "prediction_error_rms": 0.019009505195785023,
+      "speed_rms_median": 0.014203529947457976,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2500,
+      "start": "random",
+      "simulated_seconds": 30.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.661457452744933,
+      "prediction_error_rms": 0.012341322668050232,
+      "speed_rms_median": 0.009456283221426168,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2501,
+      "start": "near",
+      "simulated_seconds": 0.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": 0,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.7144134907509996,
+      "prediction_error_rms": 0.9963855991011561,
+      "speed_rms_median": 6.800152259985099,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2501,
+      "start": "near",
+      "simulated_seconds": 1.0,
+      "hits": 4,
+      "draws": 40,
+      "correct_cued": 4,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.6614100842375019,
+      "prediction_error_rms": 0.10541229990151126,
+      "speed_rms_median": 0.24718444396907663,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2501,
+      "start": "near",
+      "simulated_seconds": 10.0,
+      "hits": 4,
+      "draws": 40,
+      "correct_cued": 4,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.7869781847090168,
+      "prediction_error_rms": 0.014003659909602867,
+      "speed_rms_median": 0.00634148041513761,
+      "near_stationary": 1
+    },
+    {
+      "seed": 2501,
+      "start": "near",
+      "simulated_seconds": 30.0,
+      "hits": 4,
+      "draws": 40,
+      "correct_cued": 4,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.7752375000756543,
+      "prediction_error_rms": 0.012056436973569966,
+      "speed_rms_median": 0.0008070801637984507,
+      "near_stationary": 22
+    },
+    {
+      "seed": 2501,
+      "start": "random",
+      "simulated_seconds": 0.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 1.3202031547897597,
+      "prediction_error_rms": 1.13691416217415,
+      "speed_rms_median": 8.049398004847593,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2501,
+      "start": "random",
+      "simulated_seconds": 1.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.9101659031633215,
+      "prediction_error_rms": 0.027795982455220553,
+      "speed_rms_median": 0.08602825711707104,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2501,
+      "start": "random",
+      "simulated_seconds": 10.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.8964712374159227,
+      "prediction_error_rms": 0.013152742668931914,
+      "speed_rms_median": 0.005140071169159632,
+      "near_stationary": 5
+    },
+    {
+      "seed": 2501,
+      "start": "random",
+      "simulated_seconds": 30.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.873682523390966,
+      "prediction_error_rms": 0.012510435422762879,
+      "speed_rms_median": 0.0005010905812800734,
+      "near_stationary": 25
+    },
+    {
+      "seed": 2502,
+      "start": "near",
+      "simulated_seconds": 0.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": 0,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.7040835874542032,
+      "prediction_error_rms": 0.9355300948854285,
+      "speed_rms_median": 6.616441693404038,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2502,
+      "start": "near",
+      "simulated_seconds": 1.0,
+      "hits": 4,
+      "draws": 40,
+      "correct_cued": 4,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.6215516809368178,
+      "prediction_error_rms": 0.07674418730287673,
+      "speed_rms_median": 0.17670884710466517,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2502,
+      "start": "near",
+      "simulated_seconds": 10.0,
+      "hits": 4,
+      "draws": 40,
+      "correct_cued": 4,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.6824204644888507,
+      "prediction_error_rms": 0.018332819505288714,
+      "speed_rms_median": 0.007753799996568547,
+      "near_stationary": 1
+    },
+    {
+      "seed": 2502,
+      "start": "near",
+      "simulated_seconds": 30.0,
+      "hits": 4,
+      "draws": 40,
+      "correct_cued": 4,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.6886708666784715,
+      "prediction_error_rms": 0.012966583700482452,
+      "speed_rms_median": 0.006515108189609708,
+      "near_stationary": 4
+    },
+    {
+      "seed": 2502,
+      "start": "random",
+      "simulated_seconds": 0.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 1.2404909958369128,
+      "prediction_error_rms": 1.0998092729083992,
+      "speed_rms_median": 7.727774480321235,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2502,
+      "start": "random",
+      "simulated_seconds": 1.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.8123256441728806,
+      "prediction_error_rms": 0.024497123978245904,
+      "speed_rms_median": 0.07326137992775683,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2502,
+      "start": "random",
+      "simulated_seconds": 10.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.8063194379654938,
+      "prediction_error_rms": 0.012958912945788974,
+      "speed_rms_median": 0.008958215586612441,
+      "near_stationary": 0
+    },
+    {
+      "seed": 2502,
+      "start": "random",
+      "simulated_seconds": 30.0,
+      "hits": 0,
+      "draws": 40,
+      "correct_cued": null,
+      "mode_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nearest_rms": 0.7863187492966306,
+      "prediction_error_rms": 0.012238991995214964,
+      "speed_rms_median": 0.005970088562435343,
+      "near_stationary": 0
+    }
+  ]
+}

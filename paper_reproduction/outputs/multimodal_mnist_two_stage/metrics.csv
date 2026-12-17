@@ -1,0 +1,10 @@
+seed,model,accuracy,cosine,energy,outside,generation_dt,nonfinite,empirical_mode_coverage,correct_in_radius,status
+610,Type 1,,,,,,,,,non-finite training
+610,Type 2,,,,,,,,,non-finite training
+610,Type 3,,,,,,,,,non-finite training
+611,Type 1,,,,,,,,,non-finite training
+611,Type 2,,,,,,,,,non-finite training
+611,Type 3,,,,,,,,,non-finite training
+612,Type 1,,,,,,,,,non-finite training
+612,Type 2,,,,,,,,,non-finite training
+612,Type 3,,,,,,,,,non-finite training

@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    610,
+    611,
+    612
+  ],
+  "training_images_per_label": 100,
+  "epochs": 12,
+  "training_steps": 100,
+  "generation_steps": 3000,
+  "dt": 0.005,
+  "tau": 0.1,
+  "gamma": 0.2,
+  "draws": 4,
+  "device": "cpu",
+  "held_out_per_digit": 50,
+  "batch": 50,
+  "learning": "two-stage local step of 0.1",
+  "energy_based_learning_rate_cap": true,
+  "generated_display": "independent min-max per panel, metrics always use raw values"
+}

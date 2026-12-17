@@ -1,0 +1,23 @@
+{
+  "command": [
+    "paper_reproduction/sun_ganjidoost_followup/latent_noise.py",
+    "--out",
+    "paper_reproduction/sun_ganjidoost_followup/latent_noise_run"
+  ],
+  "seeds": [
+    2500,
+    2501,
+    2502
+  ],
+  "seed_offset": 749,
+  "time": 12,
+  "dt": 0.001,
+  "tau": 0.1,
+  "weight_training": false,
+  "checkpoint_directory": "outputs\\multimodal_two_stage",
+  "noise": [
+    "none",
+    "scaled to .3 (except zero start)",
+    "legacy (sd 0, 1, 2, 3)"
+  ]
+}
